@@ -469,6 +469,166 @@ const LATEST_BOLLYWOOD_POOL = [
     distractors: ['Raanjhan', 'Taras', 'Aaj Ki Raat'],
     youtube_video_id: '3X9bK2pQ8wM',
     fun_fact: 'Reimagines Pakistani folk legend Reshma’s classic melody into a sleek modern club number featuring Kriti Sanon.'
+  },
+  {
+    song_name: 'Jaane Tu',
+    movie_name: 'Chhaava',
+    artist: 'A.R. Rahman, Arijit Singh & Irshad Kamil',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'Whatever is written in fate only you truly know; my restless soul surrenders its every breath and secret prayer into your hands.',
+    hinglish_lyrics_1: 'Jo likha hai naseebon mein jaane tu, meri saanson ki har duaa maane tu',
+    hinglish_lyrics_2: 'Tere bina adhoori hai har subah meri, tere naam se roshan hai yeh duniya saari',
+    actor_visual_clue: 'Vicky Kaushal and Rashmika Mandanna share an intimate, regal royal-court embrace bathed in warm candlelight and warrior devotion.',
+    music_director_clue: 'Composed by maestro A.R. Rahman with sweeping orchestral strings, tender flute motifs, Irshad Kamil poetry, and Arijit Singh vocals.',
+    distractors: ['Aaya Re Toofan', 'Sajni', 'Ve Kamleya'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/1d/09/321d0936-bd42-e5f2-ea06-bab671673d17/mzaf_11324622382437380241.plus.aac.p.m4a',
+    youtube_search_query: 'Jaane Tu Chhaava Arijit Singh AR Rahman official',
+    fun_fact: 'Marked an epic romantic collaboration between A.R. Rahman and Arijit Singh for the 2025 historical blockbuster Chhaava.'
+  },
+  {
+    song_name: 'Aaya Re Toofan',
+    movie_name: 'Chhaava',
+    artist: 'A.R. Rahman, Vaishali Samant, Irshad Kamil & Kshitij Patwardhan',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'A relentless storm has arrived shaking the earth beneath; thunderous war drums announce an unyielding roar of courage that no chain can hold back.',
+    hinglish_lyrics_1: 'Garje gagan aaj aaya re toofan, har kadam pe goonje veerata kaamaan',
+    hinglish_lyrics_2: 'Haathon mein talwaar, aankhon mein aag hai, dushman ke dil mein ab darr ka raag hai',
+    actor_visual_clue: 'Vicky Kaushal charges forward as Chhatrapati Sambhaji Maharaj amid swirling saffron flags, roaring crowds, and battlefield dust.',
+    music_director_clue: 'High-octane war anthem composed by A.R. Rahman blending traditional Maratha tutari brass horns, heavy dhol percussion, and Vaishali Samant vocals.',
+    distractors: ['Jaane Tu', 'Singham Again Title Track', 'Jagga Jiteya'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/f8/b7/d0f8b7e5-53eb-e746-6a7c-e4b93239f0b4/mzaf_8313456470730197876.plus.aac.p.m4a',
+    youtube_search_query: 'Aaya Re Toofan Chhaava AR Rahman official song',
+    fun_fact: 'Features traditional Maharashtra war trumpets and folk rhythms orchestrated by A.R. Rahman.'
+  },
+  {
+    song_name: 'Zamaana Lage',
+    movie_name: 'Metro... In Dino',
+    artist: 'Pritam, Arijit Singh, Shashwat Singh, Qaisar Ul Jafri & Sandeep Shrivastava',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'It takes lifetimes just to understand the silence of a fleeting heart; yet in a bustling city of strangers, love takes only an instant to bloom.',
+    hinglish_lyrics_1: 'Tumhaare shehar ka mausam suhaana lage, ek shakhsh ko bhoolne mein zamaana lage',
+    hinglish_lyrics_2: 'Bheed mein bhi dil akela rehta hai, yaadon ka dariya chupke se behta hai',
+    actor_visual_clue: 'Anurag Basu-style interconnected city couples cross paths across rain-washed Mumbai rooftops, local trains, and warm cafe windows.',
+    music_director_clue: 'Soulful urban ballad composed by Pritam in a modern ghazal-meets-indie arrangement sung by Arijit Singh and Shashwat Singh.',
+    distractors: ['Qayde Se', 'Dil Ka Kya', 'In Dino'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/ce/83/1cce8334-0c19-42e5-ceb0-464e9cd20f07/mzaf_15769999391281259345.plus.aac.p.m4a',
+    youtube_search_query: 'Zamaana Lage Metro In Dino Pritam Arijit Singh official',
+    fun_fact: 'Adapts poet Qaisar Ul Jafri’s famous ghazal couplet as a contemporary successor to the beloved Life in a... Metro soundtrack.'
+  },
+  {
+    song_name: 'Qayde Se',
+    movie_name: 'Metro... In Dino',
+    artist: 'Pritam, Arijit Singh & Amitabh Bhattacharya',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'By the proper rules of love, my heart should have settled down cleanly; instead it breaks every boundary only to find peace beside you.',
+    hinglish_lyrics_1: 'Qayde se toh humko chup rehna tha, par dil ne jo kehna tha woh kehna tha',
+    hinglish_lyrics_2: 'Raahein mushkil hain phir bhi saath chalna hai, tere pyaar mein har dard sehna hai',
+    actor_visual_clue: 'Two weary urban lovers linger under amber streetlights sharing quiet glances while city traffic blurs behind them.',
+    music_director_clue: 'Composed by Pritam with crisp acoustic arpeggios, cello swells, Amitabh Bhattacharya lyrics, and Arijit Singh’s signature longing.',
+    distractors: ['Zamaana Lage', 'Dil Ka Kya', 'O Maahi'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/fe/79/f8fe79f1-73aa-bfad-87ab-d32c7b712c74/mzaf_4426086666840359021.plus.aac.p.m4a',
+    youtube_search_query: 'Qayde Se Metro In Dino Pritam Arijit Singh official',
+    fun_fact: 'Released on Side B of the Metro... In Dino album and quickly became a fan-favorite romantic acoustic track.'
+  },
+  {
+    song_name: 'Dil Ka Kya',
+    movie_name: 'Metro... In Dino',
+    artist: 'Pritam, Raghav Chaitanya & Anurag Sharma',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'What can be done with a stubborn heart that refuses to listen to reason? Even knowing the storm ahead, it walks straight back toward your door.',
+    hinglish_lyrics_1: 'Dil ka kya karein jo maane na baat koi, har shaam dhundhe teri hi mulaqaat koi',
+    hinglish_lyrics_2: 'Khwaabon ki galiyon mein bhatakta rehta hai, chupchaap saari baatein sehta hai',
+    actor_visual_clue: 'Modern couples navigate late-night apartment balconies, missed calls, and quiet heartbreak across neon cityscapes.',
+    music_director_clue: 'Atmospheric soft-rock ballad composed by Pritam and sung by Raghav Chaitanya with aching guitar riffs.',
+    distractors: ['Qayde Se', 'Zamaana Lage', 'Tum Se'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/d9/f4/94d9f488-c847-c587-e0b1-521a21223be6/mzaf_3813223117411619208.plus.aac.p.m4a',
+    youtube_search_query: 'Dil Ka Kya Metro In Dino Pritam Raghav Chaitanya official',
+    fun_fact: 'Raghav Chaitanya earned widespread praise for carrying forward the emotive soft-rock spirit of KK in Pritam’s Metro anthology.'
+  },
+  {
+    song_name: 'Uyi Amma',
+    movie_name: 'Azaad',
+    artist: 'Amit Trivedi, Madhubanti Bagchi & Amitabh Bhattacharya',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'Oh mother, what a mischievous spark has struck me tonight! This playful glance and swaggering rhythm leave the whole tavern swaying.',
+    hinglish_lyrics_1: 'Uyi amma haaye yeh kya ho gaya, mera dil tere peeche deewana ho gaya',
+    hinglish_lyrics_2: 'Bindiya chamke raat mein sitaaron si, mehfil jhoome tere ishaaron si',
+    actor_visual_clue: 'Rasha Thadani commands a spirited rustic stage in vibrant lehenga-choli choreography surrounded by cheering villagers and lantern light.',
+    music_director_clue: 'Earthy folk-dance banger composed by Amit Trivedi with playful percussion, harmonium hooks, and Madhubanti Bagchi vocals.',
+    distractors: ['Aaj Ki Raat', 'Taras', 'Bijuria'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/0d/1f/560d1fa3-ac19-9f34-f689-a6e535eeaa47/mzaf_11577254883801055378.plus.aac.p.m4a',
+    youtube_search_query: 'Uyi Amma Azaad Rasha Thadani Amit Trivedi official',
+    fun_fact: 'Marked Rasha Thadani’s breakout Bollywood debut dance number and went massively viral across Instagram Reels in early 2025.'
+  },
+  {
+    song_name: 'Aavan Jaavan',
+    movie_name: 'War 2',
+    artist: 'Pritam, Arijit Singh, Nikhita Gandhi & Amitabh Bhattacharya',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'Coming and going between sunlit European avenues, every glance turns into a stylish romance set to an effortless groove.',
+    hinglish_lyrics_1: 'Aavan jaavan tere sang har jagah, tu hi meri khushi ki hai wajah',
+    hinglish_lyrics_2: 'Sitaare bikhre hain aasmaan mein aaj, dil ne chuna hai pyaar ka raaj',
+    actor_visual_clue: 'Hrithik Roshan and Kiara Advani glide effortlessly down coastal European streets and sunlit piazzas in sleek summer styling.',
+    music_director_clue: 'Sleek pop-dance duet composed by Pritam pairing Arijit Singh and Nikhita Gandhi over glossy basslines.',
+    distractors: ['Ghungroo', 'Sher Khul Gaye', 'Ishq Jaisa Kuch'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/6e/cc/ac6ecc28-41b3-43a9-1740-1cdad5c8b697/mzaf_9213468887800228487.plus.aac.p.m4a',
+    youtube_search_query: 'Aavan Jaavan War 2 Hrithik Roshan Kiara Advani Pritam',
+    fun_fact: 'Reunited the War and Ghungroo hitmaking trio of Hrithik Roshan, Arijit Singh, and Pritam for the YRF Spy Universe.'
+  },
+  {
+    song_name: 'Zohra Jabeen',
+    movie_name: 'Sikandar',
+    artist: 'Pritam, Dev Negi, Nakash Aziz, Mellow D, Danish Sabri & Sameer',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'Radiant like a star gracing the celebration tonight, every beat of the qawwali-groove calls the whole gathering onto the floor.',
+    hinglish_lyrics_1: 'Zohra jabeen teri aankhon mein noor hai, mehfil mein tera jaadoo mashhoor hai',
+    hinglish_lyrics_2: 'Jhoome aaj saara jahaan khushi mein, pyaar basa hai har hansi mein',
+    actor_visual_clue: 'Salman Khan and Rashmika Mandanna perform grand Eid-festive choreography inside an illuminated palace courtyard.',
+    music_director_clue: 'Festive dance anthem composed by Pritam combining qawwali claps, electronic drop beats, and Nakash Aziz & Dev Negi vocals.',
+    distractors: ['Wallah Habibi', 'Laal Pari', 'Bade Miyan Chote Miyan Title Track'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/a1/f1/10a1f1bf-c82e-10a6-9e3b-4c8d0398c193/mzaf_16279783515365233837.plus.aac.p.m4a',
+    youtube_search_query: 'Zohra Jabeen Sikandar Salman Khan Pritam official',
+    fun_fact: 'Farah Khan choreographed this grand Eid celebration track starring Salman Khan and Rashmika Mandanna.'
+  },
+  {
+    song_name: 'Bheegi Saree',
+    movie_name: 'Param Sundari',
+    artist: 'Sachin-Jigar, Shreya Ghoshal, Adnan Sami & Amitabh Bhattacharya',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'As monsoon showers drape the evening in nostalgia, a drenched saree and breathless glances revive classic rain-drenched Bollywood romance.',
+    hinglish_lyrics_1: 'Bheegi saree mein barish ki boondein gungunati hain, teri baatein dil ko behkati hain',
+    hinglish_lyrics_2: 'Saawan ka mausam pyaar laata hai, dil mera tera hi geet gaata hai',
+    actor_visual_clue: 'Sidharth Malhotra and Janhvi Kapoor dance in pouring tropical monsoon rain amid swaying palms and glowing lanterns.',
+    music_director_clue: 'Retro-tribute monsoon duet composed by Sachin-Jigar bringing together Shreya Ghoshal and Adnan Sami.',
+    distractors: ['Pardesiya', 'Tip Tip Barsa Paani', 'Tum Kya Mile'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/18/bf/3b18bf2e-485f-b566-c609-aa95276dae9a/mzaf_17596944158243011141.plus.aac.p.m4a',
+    youtube_search_query: 'Bheegi Saree Param Sundari Shreya Ghoshal Adnan Sami official',
+    fun_fact: 'Celebrates classic 90s Bollywood rain romance while uniting Adnan Sami and Shreya Ghoshal for Sachin-Jigar.'
+  },
+  {
+    song_name: 'Laal Pari',
+    movie_name: 'Housefull 5',
+    artist: 'Yo Yo Honey Singh, Simar Kaur & Alfaaz',
+    era: '2020s',
+    release_year: 2025,
+    english_riddle_1: 'Stepping onto the cruise deck in crimson glamour, tonight belongs to shimmering champagne lights, bass drops, and unstoppable party fever.',
+    hinglish_lyrics_1: 'Laal pari tu lagdi kamaal ni, tera nakhra hai sabse bemisaal ni',
+    hinglish_lyrics_2: 'Naach aaj raat saare gham bhool ke, sitaare chamke hain tere roop se',
+    actor_visual_clue: 'An ensemble cast parties aboard a luxury cruise ship illuminated by red spotlights, confetti, and high-glam choreography.',
+    music_director_clue: 'Club hip-hop banger produced by Yo Yo Honey Singh featuring Simar Kaur and Alfaaz with heavy synth brass drops.',
+    distractors: ['Sunny Sunny', 'Tauba Tauba', 'Akhiyaan Gulaab'],
+    preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/eb/ba/87ebba01-c065-650c-c249-2bc712b3ade7/mzaf_6696101629942919037.plus.aac.p.m4a',
+    youtube_search_query: 'Laal Pari Housefull 5 Yo Yo Honey Singh official',
+    fun_fact: 'Marked Yo Yo Honey Singh’s high-energy club return to the Housefull comedy franchise in 2025.'
   }
 ];
 
@@ -499,15 +659,38 @@ async function fetchItunesPreviewUrl(songName, artistName = '') {
  * Discovers fresh latest (2024+) Bollywood songs from iTunes India API when the pre-curated pool is exhausted
  */
 async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
-  const searchTerms = [
+  const allSearchTerms = [
     'Bollywood 2026',
     'Bollywood 2025',
     'Hindi 2025 2026',
     'Arijit Singh 2025',
+    'Pritam 2025',
     'Sachin-Jigar 2025',
     'Vishal Mishra 2025',
+    'Amit Trivedi 2025',
+    'Sachet-Parampara 2025',
+    'Mithoon 2025',
+    'Shreya Ghoshal 2025',
+    'Jubin Nautiyal 2025',
+    'Diljit Dosanjh 2025',
+    'Badshah 2025',
     'Tanishk Bagchi 2025',
-    'Shashwat Sachdev'
+    'Anirudh Ravichander Hindi',
+    'Rochak Kohli 2025',
+    'B Praak 2025',
+    'Sonu Nigam 2025',
+    'A R Rahman Hindi 2025',
+    'Hindi Romance 2025',
+    'Hindi Party 2025',
+    'Bollywood Hits 2024',
+    'Indian Pop 2025'
+  ];
+
+  // Rotate search terms daily by day-of-year so fresh queries lead every day
+  const dayOffset = Math.floor(Date.now() / 86400000) % allSearchTerms.length;
+  const searchTerms = [
+    ...allSearchTerms.slice(dayOffset),
+    ...allSearchTerms.slice(0, dayOffset)
   ];
 
   const discovered = [];
@@ -667,22 +850,54 @@ async function _performDailySync(count = 10) {
       }
 
       if (!cardData) {
+        const OFFLINE_TEMPLATES = [
+          {
+            r1: `A quiet melody drifts through the midnight breeze, carrying an unspoken confession of longing from this ${candidate.release_year} soundtrack.`,
+            l1: `Raat ki hawa mein khamosh si baat hai, tere khwaabon mein meri har mulaqaat hai`,
+            l2: `Dil ke aasmaan par tera hi noor hai, bina tere har manzar adhoora lagta hai`,
+            distractors: ['Tum Se', 'O Maahi', 'Pehle Bhi Main', 'Satranga', 'Ve Kamleya']
+          },
+          {
+            r1: `Neon lights flicker across the dance floor as pounding bass and celebratory rhythms turn every heartbeat into an anthem.`,
+            l1: `Jhoome yeh mehfil aaj taaron ke neeche, dhadkan ki taal pe kadam na ruke`,
+            l2: `Chamke sitaare aur rangeen hai shaam, har lab pe goonje khushi ka paigaam`,
+            distractors: ['Taras', 'Aayi Nai', 'Tauba Tauba', 'Akhiyaan Gulaab', 'Laal Peeli Akhiyaan']
+          },
+          {
+            r1: `Between fleeting glances and whispered promises, two souls discover a love stronger than distance and time.`,
+            l1: `Teri muskaan se roshan hai meri har subah, tu hi mera sahara aur tu hi meri duaa`,
+            l2: `Chalte rahein hum saath har safar mein, basaa rahe pyaar humaari nazar mein`,
+            distractors: ['Ishq Hai', 'Saiyaara', 'Tainu Khabar Nahi', 'Raanjhan', 'Zamaana Lage']
+          },
+          {
+            r1: `Footsteps echo against thunderous drums and soaring vocals, rising high above fear into pure determination.`,
+            l1: `Aandhiyon se ladke badhna hai aage, har kadam pe naya junoon jaage`,
+            l2: `Hausla buland hai aur manzil paas hai, har dhadkan mein jeet ki aas hai`,
+            distractors: ['Aaya Re Toofan', 'Sher Khul Gaye', 'Arjan Vailly', 'Singham Again Title Track', 'Khalasi']
+          }
+        ];
+        const tplIdx = (candidate.song_name.length + addedSongs.length) % OFFLINE_TEMPLATES.length;
+        const tpl = OFFLINE_TEMPLATES[tplIdx];
+        const cleanDistractors = tpl.distractors
+          .filter((d) => d.toLowerCase() !== candidate.song_name.toLowerCase())
+          .slice(0, 3);
+
         cardData = {
           song_name: candidate.song_name,
           movie_name: candidate.movie_name,
           artist: candidate.artist,
           era: '2020s',
           release_year: candidate.release_year || 2025,
-          english_riddle_1: `My heart beats to a new rhythm every time your eyes meet mine, turning a fleeting glance into an unforgettable melody.`,
-          english_riddle_2: translateHinglishVerseLiterally(`Har lamha tera hi ehsaas hai, tu hi meri har aas hai`),
-          hinglish_lyrics_1: `Teri aankhon mein jo jaadu hai, mera dil ab bekaboo hai`,
-          hinglish_lyrics_2: `Har lamha tera hi ehsaas hai, tu hi meri har aas hai`,
-          actor_visual_clue: `A vibrant ${candidate.release_year} Bollywood musical sequence from "${candidate.movie_name}" featuring chart-topping choreography.`,
-          music_director_clue: `Brought to life by ${candidate.artist} (${candidate.release_year} release).`,
-          distractors: ['Aaj Ki Raat', 'Kesariya', 'Tauba Tauba'].filter((d) => d !== candidate.song_name).slice(0, 3),
+          english_riddle_1: tpl.r1,
+          english_riddle_2: translateHinglishVerseLiterally(tpl.l2),
+          hinglish_lyrics_1: tpl.l1,
+          hinglish_lyrics_2: tpl.l2,
+          actor_visual_clue: `A signature ${candidate.release_year} Bollywood sequence from "${candidate.movie_name}" spotlighting memorable screen chemistry.`,
+          music_director_clue: `Performed & arranged by ${candidate.artist} from the ${candidate.release_year} album "${candidate.movie_name}".`,
+          distractors: cleanDistractors,
           youtube_video_id: '',
           youtube_search_query: `${candidate.song_name} ${candidate.movie_name} ${candidate.artist} official song`,
-          fun_fact: `Trending ${candidate.release_year} Bollywood release from "${candidate.movie_name}" performed by ${candidate.artist}.`
+          fun_fact: `Featured highlight from the ${candidate.release_year} release "${candidate.movie_name}", crafted by ${candidate.artist}.`
         };
       }
 

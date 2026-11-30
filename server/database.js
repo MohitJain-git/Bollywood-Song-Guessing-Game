@@ -329,12 +329,11 @@ function initDatabase() {
       console.log('[DB] Curated cards synchronized (IDs 1..210).');
     }
 
-    // 4. Sync persisted daily latest songs from daily_synced_songs.json into SQLite if missing
+    // 4. Synchronize persisted daily latest songs from daily_synced_songs.json into SQLite by exact id
     if (initialDailySongs.length > 0) {
-      const checkByName = db.prepare('SELECT id FROM trivia_cards WHERE LOWER(TRIM(song_name)) = ?');
-      const checkById = db.prepare('SELECT id FROM trivia_cards WHERE id = ?');
-      const insertDailyStmt = db.prepare(`
-        INSERT INTO trivia_cards (
+      const checkById = db.prepare('SELECT id, song_name, english_riddle_1, hinglish_lyrics_1, added_date FROM trivia_cards WHERE id = ?');
+      const upsertDailyStmt = db.prepare(`
+        INSERT OR REPLACE INTO trivia_cards (
           id, song_name, movie_name, artist, era, release_year,
           english_riddle_1, english_riddle_2, hinglish_lyrics_1, hinglish_lyrics_2,
           actor_visual_clue, music_director_clue, distractors,
@@ -345,11 +344,20 @@ function initDatabase() {
       let syncedDailyToSqlite = 0;
       for (let i = 0; i < initialDailySongs.length; i++) {
         const card = initialDailySongs[i];
-        const normName = (card.song_name || '').toLowerCase().trim();
-        if (!normName || checkByName.get(normName)) continue;
-        const targetId = card.id && !checkById.get(card.id) ? card.id : null;
-        if (targetId) {
-          insertDailyStmt.run(
+        const normName = (card.song_name || '').trim();
+        const targetId = card.id || (211 + i);
+        if (!normName) continue;
+        const existing = checkById.get(targetId);
+        const computedRiddle2 = card.hinglish_lyrics_2
+          ? translateHinglishVerseLiterally(card.hinglish_lyrics_2)
+          : card.english_riddle_2 || '';
+        const needsUpsert =
+          !existing ||
+          existing.song_name !== card.song_name ||
+          existing.english_riddle_1 !== (card.english_riddle_1 || '') ||
+          existing.hinglish_lyrics_1 !== (card.hinglish_lyrics_1 || '');
+        if (needsUpsert) {
+          upsertDailyStmt.run(
             targetId,
             card.song_name,
             card.movie_name || '',
@@ -357,7 +365,7 @@ function initDatabase() {
             card.era || '2020s',
             card.release_year || 2024,
             card.english_riddle_1 || '',
-            card.english_riddle_2 || '',
+            computedRiddle2,
             card.hinglish_lyrics_1 || '',
             card.hinglish_lyrics_2 || '',
             card.actor_visual_clue || '',
@@ -374,7 +382,7 @@ function initDatabase() {
         }
       }
       if (syncedDailyToSqlite > 0) {
-        console.log(`[DB] Seeded ${syncedDailyToSqlite} persisted daily songs into SQLite.`);
+        console.log(`[DB] Synchronized ${syncedDailyToSqlite} persisted daily songs into SQLite.`);
       }
     }
 

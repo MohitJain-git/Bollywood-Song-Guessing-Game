@@ -449,7 +449,11 @@ export default function SoloMode({ onOpenSettings }) {
                   }
                   aria-label="Type your Bollywood song guess"
                   className="guess-input"
-                  autoFocus
+                  autoComplete="off"
+                  autoCorrect="off"
+                  autoCapitalize="words"
+                  spellCheck={false}
+                  enterKeyHint="send"
                 />
                 <button type="submit" className="btn btn-primary guess-submit-btn">
                   Submit ({calculatePoints()} Pts)

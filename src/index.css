@@ -66,13 +66,27 @@
   padding: 0;
 }
 
+html {
+  scroll-padding-bottom: calc(3.5rem + env(safe-area-inset-bottom, 0px));
+}
+
 body {
   font-family: var(--font-main);
   background-color: var(--color-bg);
   color: #f4f4f5;
   min-height: 100dvh;
-  overflow-x: hidden;
+  overflow-x: clip;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+select,
+textarea,
+a {
+  touch-action: manipulation;
 }
 
 /* View Transitions API Smooth Morphing */
@@ -675,12 +689,15 @@ body {
 
 .guess-input {
   flex: 1;
+  min-width: 0;
+  min-height: 48px;
   padding: 0.85rem 1.25rem;
   background: rgba(0, 0, 0, 0.4);
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: var(--radius-md);
   color: #fff;
-  font-size: 1rem;
+  font: inherit;
+  font-size: max(1rem, 1em);
   outline: none;
   transition: border-color 0.2s;
 }
@@ -1409,10 +1426,9 @@ body {
 /* SETTINGS MODAL */
 .modal-backdrop {
   position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
   background: rgba(0, 0, 0, 0.75);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
@@ -1420,7 +1436,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1rem;
+  padding: max(0.75rem, env(safe-area-inset-top, 0px)) 0.75rem max(0.75rem, env(safe-area-inset-bottom, 0px));
 }
 
 .modal-content {
@@ -1429,7 +1445,7 @@ body {
   border-radius: var(--radius-lg);
   width: 100%;
   max-width: 580px;
-  max-height: 90vh;
+  max-height: 90dvh;
   overflow-y: auto;
   box-shadow: var(--shadow-glow);
 }
@@ -2589,12 +2605,222 @@ body {
   margin-top: 0.85rem;
 }
 
+@media (pointer: coarse) {
+  .nav-tab-btn,
+  .era-tab-btn,
+  .btn,
+  .option-card-btn,
+  .btn-hint-outline,
+  .btn-decoder-trigger,
+  .icon-ctrl-btn,
+  .settings-trigger-btn,
+  .timer-toggle-btn,
+  .host-peek-btn {
+    min-height: 44px;
+  }
+
+  .guess-input {
+    min-height: 52px;
+  }
+}
+
 @media (max-width: 680px) {
   .clue-stepper {
     grid-template-columns: repeat(2, 1fr);
   }
   .vinyl-disc-turntable {
     display: none;
+  }
+}
+
+/* PHONE-FIRST RESPONSIVE PLAYABILITY (320px - 640px) */
+@media (max-width: 640px) {
+  .navbar-container {
+    flex-wrap: wrap;
+    row-gap: 0.65rem;
+    padding: max(0.65rem, env(safe-area-inset-top, 0px)) max(0.85rem, env(safe-area-inset-right, 0px)) 0.7rem max(0.85rem, env(safe-area-inset-left, 0px));
+  }
+
+  .brand-logo {
+    font-size: 1.65rem;
+  }
+
+  .brand-title {
+    font-size: 1.25rem;
+  }
+
+  .mode-nav-tabs {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    padding: 0.25rem;
+    gap: 0.25rem;
+  }
+
+  .nav-tab-btn {
+    flex: 1 1 0;
+    justify-content: center;
+    padding: 0.55rem 0.45rem;
+    font-size: 0.78rem;
+    min-height: 44px;
+    white-space: nowrap;
+  }
+
+  .main-content {
+    padding: 0.95rem max(0.75rem, env(safe-area-inset-left, 0px)) max(2.25rem, env(safe-area-inset-bottom, 0px));
+  }
+
+  .stats-bar {
+    gap: 0.45rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .stat-pill {
+    padding: 0.38rem 0.72rem;
+    font-size: 0.78rem;
+  }
+
+  /* Horizontal snap-scrollable era selector keeps clues above the fold on phones */
+  .era-filter-tabs {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    padding-bottom: 0.25rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .era-filter-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .era-tab-btn {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+    white-space: nowrap;
+    min-height: 40px;
+    padding: 0.45rem 0.85rem;
+  }
+
+  .clue-box,
+  .guess-section,
+  .mystery-audio-card,
+  .answer-card-revealed,
+  .active-turn-box,
+  .steal-turn-box,
+  .smart-decoder-card {
+    padding: 1rem 0.95rem;
+  }
+
+  .clue-header {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .clue-action-bar {
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .reveal-clue-btn,
+  .btn-decoder-trigger {
+    flex: none;
+    max-width: 100%;
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .text-guess-form {
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .team-name-edit-input,
+  input:not([type="checkbox"], [type="radio"]),
+  select,
+  textarea {
+    font-size: max(1rem, 1em);
+  }
+
+  .guess-submit-btn,
+  .team-check-btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .option-card-btn {
+    padding: 0.9rem 1rem;
+    min-height: 52px;
+  }
+
+  .title-mask-display {
+    font-size: clamp(0.95rem, 4.2vw, 1.18rem);
+    letter-spacing: 0.05em;
+    padding: 0.65rem 0.65rem;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .audio-waveform-box {
+    height: 112px;
+  }
+
+  .audio-timer-overlay {
+    padding: 0.42rem 0.85rem;
+    max-width: 92%;
+    text-align: center;
+  }
+
+  .idle-state-tag,
+  .playing-state-tag {
+    font-size: 0.8rem;
+  }
+
+  .team-scores-header {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+    margin-bottom: 0.95rem;
+  }
+
+  .team-score-card {
+    padding: 0.75rem 0.55rem;
+  }
+
+  .team-points {
+    font-size: 1.55rem;
+  }
+
+  .round-status-bar {
+    padding: 0.65rem 0.8rem;
+    gap: 0.55rem;
+  }
+
+  .round-status-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .turn-banner,
+  .steal-banner-header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.7rem 0.85rem;
+  }
+
+  .verbal-controls-grid,
+  .secret-actions,
+  .key-input-form {
+    flex-direction: column;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .app-footer {
+    padding: 1.15rem 0.85rem max(1.15rem, env(safe-area-inset-bottom, 0px));
   }
 }
 

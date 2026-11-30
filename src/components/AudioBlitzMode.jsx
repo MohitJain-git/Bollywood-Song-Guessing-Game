@@ -529,7 +529,7 @@ export default function AudioBlitzMode() {
           {/* NATIVE HTML5 AUDIO ELEMENT */}
           <audio
             ref={audioRef}
-            src={card.preview_url && card.id > 240 ? card.preview_url : `/audio_clips/${card.id}.mp3`}
+            src={`/audio_clips/${card.id}.mp3`}
             preload="auto"
             crossOrigin="anonymous"
             onTimeUpdate={handleTimeUpdate}
@@ -731,7 +731,11 @@ export default function AudioBlitzMode() {
                     }
                     aria-label="Type your Bollywood song guess"
                     className="guess-input"
-                    autoFocus
+                    autoComplete="off"
+                    autoCorrect="off"
+                    autoCapitalize="words"
+                    spellCheck={false}
+                    enterKeyHint="send"
                   />
                   <button type="submit" className="btn btn-primary guess-submit-btn">
                     Submit ({calculatePoints()} Pts)

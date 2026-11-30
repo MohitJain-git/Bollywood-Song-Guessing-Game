@@ -494,7 +494,7 @@ export default function TeamPartyMode() {
               <span className="round-target">• First to {targetScore} Pts</span>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2 round-status-actions">
               {/* Host Secret Peek Button */}
               {card && !isAnswerRevealed && (
                 <button
@@ -595,7 +595,7 @@ export default function TeamPartyMode() {
                   {!isStealPhase ? (
                     <div className="active-turn-box" style={{ borderColor: activeTeam.color }}>
                       <div className="turn-banner" style={{ background: `${activeTeam.color}22` }}>
-                        <div className="flex items-center gap-2">
+                        <div className="flex flex-wrap items-center gap-2 round-status-actions">
                           <Flame size={20} style={{ color: activeTeam.color }} />
                           <span className="font-bold text-lg text-white">
                             {activeTeam.name}'s Turn to Guess!
@@ -633,8 +633,13 @@ export default function TeamPartyMode() {
                                   ? `${activeTeam.name}, type or click a choice below (+${calculatePoints()} PTS)...`
                                   : `${activeTeam.name}, type for FULL POINTS (+${calculatePoints()} PTS)...`
                               }
+                              aria-label={`${activeTeam.name} song guess`}
                               className="guess-input"
-                              autoFocus
+                              autoComplete="off"
+                              autoCorrect="off"
+                              autoCapitalize="words"
+                              spellCheck={false}
+                              enterKeyHint="send"
                             />
                             <button type="submit" className="btn btn-primary team-check-btn">
                               <Search size={18} />
@@ -717,7 +722,7 @@ export default function TeamPartyMode() {
                     /* Phase 2: STEAL PHASE FOR RIVAL TEAM */
                     <div className="steal-turn-box animate-scale-up" style={{ borderColor: rivalTeam.color }}>
                       <div className="steal-banner-header" style={{ background: `${rivalTeam.color}25` }}>
-                        <div className="flex items-center gap-2">
+                        <div className="flex flex-wrap items-center gap-2 round-status-actions">
                           <Zap size={22} className="text-amber-400 animate-bounce" />
                           <span className="font-bold text-lg text-amber-300">
                             STEAL CHANCE FOR {rivalTeam.name.toUpperCase()}!
@@ -732,8 +737,13 @@ export default function TeamPartyMode() {
                           value={stealInput}
                           onChange={(e) => setStealInput(e.target.value)}
                           placeholder={`${rivalTeam.name}, type your steal guess...`}
+                          aria-label={`${rivalTeam.name} steal song guess`}
                           className="guess-input border-amber-400"
-                          autoFocus
+                          autoComplete="off"
+                          autoCorrect="off"
+                          autoCapitalize="words"
+                          spellCheck={false}
+                          enterKeyHint="send"
                         />
                         <button type="submit" className="btn btn-warning team-check-btn">
                           <Zap size={18} />

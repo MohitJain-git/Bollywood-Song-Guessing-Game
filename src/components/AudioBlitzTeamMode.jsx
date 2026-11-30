@@ -634,7 +634,7 @@ export default function AudioBlitzTeamMode({ initialEra = 'all' }) {
               <span className="round-target">• First to {targetScore} Pts</span>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2 round-status-actions">
               {card && !isAnswerRevealed && (
                 <button
                   onClick={() => setShowHostPeek((prev) => !prev)}
@@ -728,7 +728,7 @@ export default function AudioBlitzTeamMode({ initialEra = 'all' }) {
               {/* Native HTML5 Audio Element */}
               <audio
                 ref={audioRef}
-                src={card.preview_url && card.id > 240 ? card.preview_url : `/audio_clips/${card.id}.mp3`}
+                src={`/audio_clips/${card.id}.mp3`}
                 preload="auto"
                 crossOrigin="anonymous"
                 onTimeUpdate={handleTimeUpdate}
@@ -902,7 +902,7 @@ export default function AudioBlitzTeamMode({ initialEra = 'all' }) {
                     {!isStealPhase ? (
                       <div className="active-turn-box" style={{ borderColor: activeTeam.color }}>
                         <div className="turn-banner" style={{ background: `${activeTeam.color}22` }}>
-                          <div className="flex items-center gap-2">
+                          <div className="flex flex-wrap items-center gap-2 round-status-actions">
                             <Flame size={20} style={{ color: activeTeam.color }} />
                             <span className="font-bold text-lg text-white">
                               {activeTeam.name}'s Turn to Guess!
@@ -938,8 +938,13 @@ export default function AudioBlitzTeamMode({ initialEra = 'all' }) {
                                     ? `${activeTeam.name}, type or click a choice below (+${calculatePoints()} PTS)...`
                                     : `${activeTeam.name}, type song name for FULL POINTS (+${calculatePoints()} PTS)...`
                                 }
+                                aria-label={`${activeTeam.name} 5-second audio guess`}
                                 className="guess-input"
-                                autoFocus
+                                autoComplete="off"
+                                autoCorrect="off"
+                                autoCapitalize="words"
+                                spellCheck={false}
+                                enterKeyHint="send"
                               />
                               <button type="submit" className="btn btn-primary team-check-btn">
                                 <Search size={18} />
@@ -1031,7 +1036,7 @@ export default function AudioBlitzTeamMode({ initialEra = 'all' }) {
                       /* Phase 2: Steal Phase for Rival Team */
                       <div className="steal-turn-box animate-scale-up" style={{ borderColor: rivalTeam.color }}>
                         <div className="steal-banner-header" style={{ background: `${rivalTeam.color}25` }}>
-                          <div className="flex items-center gap-2">
+                          <div className="flex flex-wrap items-center gap-2 round-status-actions">
                             <Zap size={22} className="text-amber-400 animate-bounce" />
                             <span className="font-bold text-lg text-amber-300">
                               STEAL CHANCE FOR {rivalTeam.name.toUpperCase()}!
@@ -1046,8 +1051,13 @@ export default function AudioBlitzTeamMode({ initialEra = 'all' }) {
                             value={stealInput}
                             onChange={(e) => setStealInput(e.target.value)}
                             placeholder={`${rivalTeam.name}, type your steal guess...`}
+                            aria-label={`${rivalTeam.name} steal song guess`}
                             className="guess-input border-amber-400"
-                            autoFocus
+                            autoComplete="off"
+                            autoCorrect="off"
+                            autoCapitalize="words"
+                            spellCheck={false}
+                            enterKeyHint="send"
                           />
                           <button type="submit" className="btn btn-warning team-check-btn">
                             <Zap size={18} />
