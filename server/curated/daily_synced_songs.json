@@ -3753,5 +3753,59 @@
     "id": 335,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "Heer Aasmani",
+    "movie_name": "Fighter",
+    "artist": "B. Praak, Vishal Dadlani, Sheykhar Ravjiani, Kumaar & Vishal & Shekhar",
+    "era": "2020s",
+    "release_year": 2024,
+    "english_riddle_1": "A quiet melody drifts through the midnight breeze, carrying an unspoken confession of longing from this 2024 soundtrack.",
+    "english_riddle_2": "Heart of sky on your only light is, without your every manzar adhoora feels is",
+    "hinglish_lyrics_1": "Raat ki hawa mein khamosh si baat hai, tere khwaabon mein meri har mulaqaat hai",
+    "hinglish_lyrics_2": "Dil ke aasmaan par tera hi noor hai, bina tere har manzar adhoora lagta hai",
+    "actor_visual_clue": "A signature 2024 Bollywood sequence from \"Fighter\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by B. Praak, Vishal Dadlani, Sheykhar Ravjiani, Kumaar & Vishal & Shekhar from the 2024 album \"Fighter\".",
+    "distractors": [
+      "Tum Se",
+      "O Maahi",
+      "Pehle Bhi Main"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "Heer Aasmani Fighter B. Praak, Vishal Dadlani, Sheykhar Ravjiani, Kumaar & Vishal & Shekhar official song",
+    "fun_fact": "Featured highlight from the 2024 release \"Fighter\", crafted by B. Praak, Vishal Dadlani, Sheykhar Ravjiani, Kumaar & Vishal & Shekhar.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/b5/01/18b501de-4c5c-0117-bf2a-b92d9853c0b9/mzaf_14287919522412443686.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-05",
+    "id": 336,
+    "times_played": 0,
+    "times_correct": 0
+  },
+  {
+    "song_name": "Levels & Graphs",
+    "movie_name": "House Navior",
+    "artist": "Navaan Sandhu",
+    "era": "2020s",
+    "release_year": 2025,
+    "english_riddle_1": "A quiet melody drifts through the midnight breeze, carrying an unspoken confession of longing from this 2025 soundtrack.",
+    "english_riddle_2": "Heart of sky on your only light is, without your every manzar adhoora feels is",
+    "hinglish_lyrics_1": "Raat ki hawa mein khamosh si baat hai, tere khwaabon mein meri har mulaqaat hai",
+    "hinglish_lyrics_2": "Dil ke aasmaan par tera hi noor hai, bina tere har manzar adhoora lagta hai",
+    "actor_visual_clue": "A signature 2025 Bollywood sequence from \"House Navior\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Navaan Sandhu from the 2025 album \"House Navior\".",
+    "distractors": [
+      "Tum Se",
+      "O Maahi",
+      "Pehle Bhi Main"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "Levels & Graphs House Navior Navaan Sandhu official song",
+    "fun_fact": "Featured highlight from the 2025 release \"House Navior\", crafted by Navaan Sandhu.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/19/63/6d196344-5cda-54e2-18d5-8d49cffdf6e5/mzaf_9790533137429514197.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-05",
+    "id": 337,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
