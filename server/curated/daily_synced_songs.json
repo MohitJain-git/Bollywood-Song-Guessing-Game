@@ -3807,5 +3807,32 @@
     "id": 337,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "Bandana",
+    "movie_name": "Bandana",
+    "artist": "Shubh",
+    "era": "2020s",
+    "release_year": 2024,
+    "english_riddle_1": "Footsteps echo against thunderous drums and soaring vocals, rising high above fear into pure determination.",
+    "english_riddle_2": "Hausla buland is and destination near is, every heartbeat in victory of hope is",
+    "hinglish_lyrics_1": "Aandhiyon se ladke badhna hai aage, har kadam pe naya junoon jaage",
+    "hinglish_lyrics_2": "Hausla buland hai aur manzil paas hai, har dhadkan mein jeet ki aas hai",
+    "actor_visual_clue": "A signature 2024 Bollywood sequence from \"Bandana\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Shubh from the 2024 album \"Bandana\".",
+    "distractors": [
+      "Aaya Re Toofan",
+      "Sher Khul Gaye",
+      "Arjan Vailly"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "Bandana Bandana Shubh official song",
+    "fun_fact": "Featured highlight from the 2024 release \"Bandana\", crafted by Shubh.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/54/0c/d8540c8a-764c-8366-4465-72cc5a2811bb/mzaf_12094920682798288128.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-06",
+    "id": 338,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
