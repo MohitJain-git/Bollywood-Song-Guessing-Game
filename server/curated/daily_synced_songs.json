@@ -3861,5 +3861,32 @@
     "id": 339,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "Paro",
+    "movie_name": "Paro",
+    "artist": "Aditya Rikhari & UNPLG'd",
+    "era": "2020s",
+    "release_year": 2024,
+    "english_riddle_1": "A quiet melody drifts through the midnight breeze, carrying an unspoken confession of longing from this 2024 soundtrack.",
+    "english_riddle_2": "Heart of sky on your only light is, without your every manzar adhoora feels is",
+    "hinglish_lyrics_1": "Raat ki hawa mein khamosh si baat hai, tere khwaabon mein meri har mulaqaat hai",
+    "hinglish_lyrics_2": "Dil ke aasmaan par tera hi noor hai, bina tere har manzar adhoora lagta hai",
+    "actor_visual_clue": "A signature 2024 Bollywood sequence from \"Paro\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Aditya Rikhari & UNPLG'd from the 2024 album \"Paro\".",
+    "distractors": [
+      "Tum Se",
+      "O Maahi",
+      "Pehle Bhi Main"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "Paro Paro Aditya Rikhari & UNPLG'd official song",
+    "fun_fact": "Featured highlight from the 2024 release \"Paro\", crafted by Aditya Rikhari & UNPLG'd.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/b1/ac/9bb1ac20-02a2-1dab-81e6-d85aeec8115a/mzaf_17641585812193935057.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-09",
+    "id": 340,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
