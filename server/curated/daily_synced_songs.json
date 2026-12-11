@@ -3888,5 +3888,32 @@
     "id": 340,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "Geeli Maachis",
+    "movie_name": "Bollywood Item Songs",
+    "artist": "Mithoon, Madhubanti Bagchi, Shadab Faridi & Sayeed Quadri",
+    "era": "2020s",
+    "release_year": 2024,
+    "english_riddle_1": "Neon lights flicker across the dance floor as pounding bass and celebratory rhythms turn every heartbeat into an anthem.",
+    "english_riddle_2": "Shines stars and rangeen is evening, every lab on goonje happiness of paigaam",
+    "hinglish_lyrics_1": "Jhoome yeh mehfil aaj taaron ke neeche, dhadkan ki taal pe kadam na ruke",
+    "hinglish_lyrics_2": "Chamke sitaare aur rangeen hai shaam, har lab pe goonje khushi ka paigaam",
+    "actor_visual_clue": "A signature 2024 Bollywood sequence from \"Bollywood Item Songs\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Mithoon, Madhubanti Bagchi, Shadab Faridi & Sayeed Quadri from the 2024 album \"Bollywood Item Songs\".",
+    "distractors": [
+      "Taras",
+      "Aayi Nai",
+      "Tauba Tauba"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "Geeli Maachis Bollywood Item Songs Mithoon, Madhubanti Bagchi, Shadab Faridi & Sayeed Quadri official song",
+    "fun_fact": "Featured highlight from the 2024 release \"Bollywood Item Songs\", crafted by Mithoon, Madhubanti Bagchi, Shadab Faridi & Sayeed Quadri.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/a4/37/51a437e5-8faf-10a9-0e55-ec246518764e/mzaf_755328151835492944.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-11",
+    "id": 341,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
