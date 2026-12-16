@@ -3915,5 +3915,32 @@
     "id": 341,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "Maatrubhumi",
+    "movie_name": "Maatrubhumi: May War Rest in Peace",
+    "artist": "Himesh Reshammiya, Arijit Singh, Shreya Ghoshal & Master Mani Dharamkot",
+    "era": "2020s",
+    "release_year": 2026,
+    "english_riddle_1": "Footsteps echo against thunderous drums and soaring vocals, rising high above fear into pure determination.",
+    "english_riddle_2": "Hausla buland is and destination near is, every heartbeat in victory of hope is",
+    "hinglish_lyrics_1": "Aandhiyon se ladke badhna hai aage, har kadam pe naya junoon jaage",
+    "hinglish_lyrics_2": "Hausla buland hai aur manzil paas hai, har dhadkan mein jeet ki aas hai",
+    "actor_visual_clue": "A signature 2026 Bollywood sequence from \"Maatrubhumi: May War Rest in Peace\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Himesh Reshammiya, Arijit Singh, Shreya Ghoshal & Master Mani Dharamkot from the 2026 album \"Maatrubhumi: May War Rest in Peace\".",
+    "distractors": [
+      "Aaya Re Toofan",
+      "Sher Khul Gaye",
+      "Arjan Vailly"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "Maatrubhumi Maatrubhumi: May War Rest in Peace Himesh Reshammiya, Arijit Singh, Shreya Ghoshal & Master Mani Dharamkot official song",
+    "fun_fact": "Featured highlight from the 2026 release \"Maatrubhumi: May War Rest in Peace\", crafted by Himesh Reshammiya, Arijit Singh, Shreya Ghoshal & Master Mani Dharamkot.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/b0/c2/66b0c26f-2885-b86c-6f25-2e16fc5686c0/mzaf_11512415453832422098.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-16",
+    "id": 342,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
