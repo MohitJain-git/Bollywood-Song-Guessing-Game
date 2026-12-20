@@ -3942,5 +3942,32 @@
     "id": 342,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "Aankhein",
+    "movie_name": "Call Me Bae - Season 2",
+    "artist": "Vishal Mishra",
+    "era": "2020s",
+    "release_year": 2026,
+    "english_riddle_1": "A quiet melody drifts through the midnight breeze, carrying an unspoken confession of longing from this 2026 soundtrack.",
+    "english_riddle_2": "Heart of sky on your only light is, without your every manzar adhoora feels is",
+    "hinglish_lyrics_1": "Raat ki hawa mein khamosh si baat hai, tere khwaabon mein meri har mulaqaat hai",
+    "hinglish_lyrics_2": "Dil ke aasmaan par tera hi noor hai, bina tere har manzar adhoora lagta hai",
+    "actor_visual_clue": "A signature 2026 Bollywood sequence from \"Call Me Bae - Season 2\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Vishal Mishra from the 2026 album \"Call Me Bae - Season 2\".",
+    "distractors": [
+      "Tum Se",
+      "O Maahi",
+      "Pehle Bhi Main"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "Aankhein Call Me Bae - Season 2 Vishal Mishra official song",
+    "fun_fact": "Featured highlight from the 2026 release \"Call Me Bae - Season 2\", crafted by Vishal Mishra.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/4d/cb/9e4dcb8f-7411-9a67-96dc-15af7228ed54/mzaf_898670570870406159.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-20",
+    "id": 343,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
