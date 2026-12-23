@@ -4023,5 +4023,32 @@
     "id": 345,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "They Call Him King",
+    "movie_name": "KING",
+    "artist": "Anirudh Ravichander, Diljit Dosanjh, Heisenberg & Kumaar",
+    "era": "2020s",
+    "release_year": 2026,
+    "english_riddle_1": "Between fleeting glances and whispered promises, two souls discover a love stronger than distance and time.",
+    "english_riddle_2": "Walking stay we company every journey in, settled stay love our gaze in",
+    "hinglish_lyrics_1": "Teri muskaan se roshan hai meri har subah, tu hi mera sahara aur tu hi meri duaa",
+    "hinglish_lyrics_2": "Chalte rahein hum saath har safar mein, basaa rahe pyaar humaari nazar mein",
+    "actor_visual_clue": "A signature 2026 Bollywood sequence from \"KING\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Anirudh Ravichander, Diljit Dosanjh, Heisenberg & Kumaar from the 2026 album \"KING\".",
+    "distractors": [
+      "Ishq Hai",
+      "Saiyaara",
+      "Tainu Khabar Nahi"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "They Call Him King KING Anirudh Ravichander, Diljit Dosanjh, Heisenberg & Kumaar official song",
+    "fun_fact": "Featured highlight from the 2026 release \"KING\", crafted by Anirudh Ravichander, Diljit Dosanjh, Heisenberg & Kumaar.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/52/ae/e452ae1b-8778-aeb3-257f-11efab00ac0c/mzaf_11365786442905571172.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-23",
+    "id": 346,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
