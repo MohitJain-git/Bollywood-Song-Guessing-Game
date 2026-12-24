@@ -4050,5 +4050,32 @@
     "id": 346,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "Karo Swagat",
+    "movie_name": "KING",
+    "artist": "Sachin-Jigar, Diljit Dosanjh, Anirudh Ravichander, Kumaar & Heisenberg",
+    "era": "2020s",
+    "release_year": 2026,
+    "english_riddle_1": "Footsteps echo against thunderous drums and soaring vocals, rising high above fear into pure determination.",
+    "english_riddle_2": "Hausla buland is and destination near is, every heartbeat in victory of hope is",
+    "hinglish_lyrics_1": "Aandhiyon se ladke badhna hai aage, har kadam pe naya junoon jaage",
+    "hinglish_lyrics_2": "Hausla buland hai aur manzil paas hai, har dhadkan mein jeet ki aas hai",
+    "actor_visual_clue": "A signature 2026 Bollywood sequence from \"KING\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Sachin-Jigar, Diljit Dosanjh, Anirudh Ravichander, Kumaar & Heisenberg from the 2026 album \"KING\".",
+    "distractors": [
+      "Aaya Re Toofan",
+      "Sher Khul Gaye",
+      "Arjan Vailly"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "Karo Swagat KING Sachin-Jigar, Diljit Dosanjh, Anirudh Ravichander, Kumaar & Heisenberg official song",
+    "fun_fact": "Featured highlight from the 2026 release \"KING\", crafted by Sachin-Jigar, Diljit Dosanjh, Anirudh Ravichander, Kumaar & Heisenberg.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/0c/b0/3a0cb064-12ef-2f4f-05eb-a0476558cbc7/mzaf_1788367742450693058.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-24",
+    "id": 347,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
