@@ -4077,5 +4077,32 @@
     "id": 347,
     "times_played": 0,
     "times_correct": 0
+  },
+  {
+    "song_name": "They Call Him King - KING Theme",
+    "movie_name": "KING",
+    "artist": "Anirudh Ravichander & Heisenberg",
+    "era": "2020s",
+    "release_year": 2026,
+    "english_riddle_1": "Footsteps echo against thunderous drums and soaring vocals, rising high above fear into pure determination.",
+    "english_riddle_2": "Hausla buland is and destination near is, every heartbeat in victory of hope is",
+    "hinglish_lyrics_1": "Aandhiyon se ladke badhna hai aage, har kadam pe naya junoon jaage",
+    "hinglish_lyrics_2": "Hausla buland hai aur manzil paas hai, har dhadkan mein jeet ki aas hai",
+    "actor_visual_clue": "A signature 2026 Bollywood sequence from \"KING\" spotlighting memorable screen chemistry.",
+    "music_director_clue": "Performed & arranged by Anirudh Ravichander & Heisenberg from the 2026 album \"KING\".",
+    "distractors": [
+      "Aaya Re Toofan",
+      "Sher Khul Gaye",
+      "Arjan Vailly"
+    ],
+    "youtube_video_id": "",
+    "youtube_search_query": "They Call Him King - KING Theme KING Anirudh Ravichander & Heisenberg official song",
+    "fun_fact": "Featured highlight from the 2026 release \"KING\", crafted by Anirudh Ravichander & Heisenberg.",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/cf/5d/88cf5d41-c896-9937-2e22-3b4448f1f4c5/mzaf_11771447895854429888.plus.aac.p.m4a",
+    "is_daily_latest": true,
+    "added_date": "2026-12-25",
+    "id": 348,
+    "times_played": 0,
+    "times_correct": 0
   }
 ]
