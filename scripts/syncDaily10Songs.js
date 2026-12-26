@@ -41,7 +41,11 @@ function findFfmpeg() {
       try {
         execFileSync(
           ffmpegBin,
-          ['-y', '-i', card.preview_url, '-t', '15', '-c:a', 'libmp3lame', '-q:a', '5', outPath],
+          [
+            '-y', '-i', card.preview_url,
+            '-af', 'silenceremove=start_periods=1:start_threshold=-32dB:detection=peak,atrim=0:15',
+            '-c:a', 'libmp3lame', '-q:a', '5', outPath
+          ],
           { stdio: 'ignore' }
         );
         console.log(`[Daily 10 Sync] ✅ Extracted 15s studio MP3: public/audio_clips/${card.id}.mp3 (${card.song_name})`);

@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { CURATED_210_SONGS } = require('./curated');
+const { CURATED_210_SONGS, FAMOUS_50_SONGS } = require('./curated');
 const { SEED_TRIVIA_CARDS } = require('./seedData');
 const { translateHinglishVerseLiterally } = require('./literalTranslator');
 
@@ -21,7 +21,7 @@ try {
   console.warn('[DB] Could not load daily_synced_songs.json:', e.message);
 }
 
-// Prepare memory card catalog as pristine fallback (includes curated 210 + persisted daily synced songs)
+// Prepare memory card catalog as pristine fallback (includes curated 210 + persisted daily synced songs + famous 50 pack)
 const inMemoryCards = [
   ...CURATED_210_SONGS.map((c, idx) => ({
     ...c,
@@ -41,6 +41,14 @@ const inMemoryCards = [
       : typeof c.distractors === 'string'
       ? JSON.parse(c.distractors || '[]')
       : []
+  })),
+  ...FAMOUS_50_SONGS.map((c, idx) => ({
+    ...c,
+    id: c.id || (349 + idx),
+    is_daily_latest: false,
+    times_played: 0,
+    times_correct: 0,
+    distractors: Array.isArray(c.distractors) ? c.distractors : []
   }))
 ];
 
@@ -383,6 +391,61 @@ function initDatabase() {
       }
       if (syncedDailyToSqlite > 0) {
         console.log(`[DB] Synchronized ${syncedDailyToSqlite} persisted daily songs into SQLite.`);
+      }
+    }
+
+    // 5. Synchronize Famous 50 Bollywood Expansion Pack (IDs 349..398) into SQLite
+    if (Array.isArray(FAMOUS_50_SONGS) && FAMOUS_50_SONGS.length > 0) {
+      const checkById = db.prepare('SELECT id, song_name, english_riddle_1, english_riddle_2 FROM trivia_cards WHERE id = ?');
+      const upsertFamousStmt = db.prepare(`
+        INSERT OR REPLACE INTO trivia_cards (
+          id, song_name, movie_name, artist, era, release_year,
+          english_riddle_1, english_riddle_2, hinglish_lyrics_1, hinglish_lyrics_2,
+          actor_visual_clue, music_director_clue, distractors,
+          youtube_video_id, youtube_search_query, fun_fact,
+          preview_url, is_daily_latest, added_date
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `);
+      let syncedFamous = 0;
+      for (let i = 0; i < FAMOUS_50_SONGS.length; i++) {
+        const card = FAMOUS_50_SONGS[i];
+        const targetId = card.id || (349 + i);
+        const computedRiddle2 = card.hinglish_lyrics_2
+          ? translateHinglishVerseLiterally(card.hinglish_lyrics_2)
+          : card.english_riddle_2 || '';
+        const existing = checkById.get(targetId);
+        if (
+          !existing ||
+          existing.song_name !== card.song_name ||
+          existing.english_riddle_1 !== (card.english_riddle_1 || '') ||
+          existing.english_riddle_2 !== computedRiddle2
+        ) {
+          upsertFamousStmt.run(
+            targetId,
+            card.song_name,
+            card.movie_name || '',
+            card.artist || '',
+            card.era || '2000s',
+            card.release_year || 2005,
+            card.english_riddle_1 || '',
+            computedRiddle2,
+            card.hinglish_lyrics_1 || '',
+            card.hinglish_lyrics_2 || '',
+            card.actor_visual_clue || '',
+            card.music_director_clue || '',
+            JSON.stringify(Array.isArray(card.distractors) ? card.distractors : []),
+            card.youtube_video_id || '',
+            card.youtube_search_query || `${card.song_name} ${card.movie_name} official`,
+            card.fun_fact || '',
+            card.preview_url || '',
+            0,
+            ''
+          );
+          syncedFamous++;
+        }
+      }
+      if (syncedFamous > 0) {
+        console.log(`[DB] Synchronized ${syncedFamous} Famous 50 curated songs (IDs 349..398) into SQLite.`);
       }
     }
 

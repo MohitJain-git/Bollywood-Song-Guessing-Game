@@ -55,9 +55,9 @@ function isClipReady(cardId) {
   } catch (e) {
     // Filesystem check issue
   }
-  // Cards 1-305 are bundled in public/audio_clips and dist/audio_clips
+  // Cards 1-398 are bundled in public/audio_clips and dist/audio_clips
   const numId = parseInt(cardId, 10);
-  return numId >= 1 && numId <= 305;
+  return numId >= 1 && numId <= 398;
 }
 
 const BAD_KEYWORDS = [
