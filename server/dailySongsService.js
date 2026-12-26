@@ -629,37 +629,520 @@ const LATEST_BOLLYWOOD_POOL = [
     preview_url: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/eb/ba/87ebba01-c065-650c-c249-2bc712b3ade7/mzaf_6696101629942919037.plus.aac.p.m4a',
     youtube_search_query: 'Laal Pari Housefull 5 Yo Yo Honey Singh official',
     fun_fact: 'Marked Yo Yo Honey Singh’s high-energy club return to the Housefull comedy franchise in 2025.'
+  },
+  // === 30 CURATED FAMOUS 2010s BOLLYWOOD HITS (Auto-synced 10/day with instant 00:00 studio clips) ===
+  {
+    song_name: 'Phir Le Aya Dil',
+    movie_name: 'Barfi!',
+    artist: 'Arijit Singh, Pritam',
+    era: '2010s',
+    release_year: 2012,
+    english_riddle_1: 'My helpless heart has brought me right back to your doorstep; what can be done when even unfinished memories refuse to stay quiet?',
+    hinglish_lyrics_1: 'Phir le aaya dil majboor kya keeje, raas na aaya rehna door kya keeje',
+    hinglish_lyrics_2: 'Dil keh raha usey mukammal kar bhi aao, woh jo adhoori si baat baaki hai',
+    actor_visual_clue: 'Ranbir Kapoor and Ileana D’Cruz share nostalgic vintage Kolkata glances across rain-washed balconies and timeless sepia charm.',
+    music_director_clue: 'Soulful retro-ghazal masterpiece composed by Pritam with Sayeed Quadri’s poetry and Arijit Singh’s breakthrough reprise vocals.',
+    distractors: ['Aashiyan', 'Kabira', 'Channa Mereya'],
+    youtube_search_query: 'Phir Le Aya Dil Barfi Arijit Singh Pritam official',
+    fun_fact: 'Widely considered one of Arijit Singh’s early career-defining performances alongside Rekha Bhardwaj’s original version.'
+  },
+  {
+    song_name: 'Aashiyan',
+    movie_name: 'Barfi!',
+    artist: 'Shreya Ghoshal, Nikhil Paul George, Pritam',
+    era: '2010s',
+    release_year: 2012,
+    english_riddle_1: 'With just two tiny palms of sunlight and childlike laughter, let us build a cozy little home where every sorrow melts away.',
+    hinglish_lyrics_1: 'Itni si hansi, itni si khushi, itna sa tukda chaand ka, khwaabon ke tinkon se chal banaayein aashiyan',
+    hinglish_lyrics_2: 'Dabe dabe paaon se aaye haule haule zindagi, hothon pe kundi chadha ke hum taale laga ke chal',
+    actor_visual_clue: 'Ranbir Kapoor and Priyanka Chopra share playful bicycle rides and whimsical Darjeeling hillside moments filled with pure innocence.',
+    music_director_clue: 'Whimsical acoustic-ukulele delight composed by Pritam with Swanand Kirkire lyrics and Shreya Ghoshal & Nikhil Paul George vocals.',
+    distractors: ['Phir Le Aya Dil', 'Ala Barfi', 'Saibo'],
+    youtube_search_query: 'Aashiyan Barfi Shreya Ghoshal Pritam official',
+    fun_fact: 'Its light whistling and breezy acoustic arrangement earned Pritam the Filmfare Award for Best Music Director for Barfi!.'
+  },
+  {
+    song_name: 'Saibo',
+    movie_name: 'Shor in the City',
+    artist: 'Shreya Ghoshal, Tochi Raina, Sachin-Jigar',
+    era: '2010s',
+    release_year: 2011,
+    english_riddle_1: 'Walk gently beside me without hurry, O beloved—let the city noise fade while our quiet moments linger just a little longer.',
+    hinglish_lyrics_1: 'Maane na bairi jiya, teekhe nainon ke baan chalaaye, dheere dheere chalna saibo',
+    hinglish_lyrics_2: 'Thoda thoda shor hai dil mein, thoda thoda pyaar hai mann mein',
+    actor_visual_clue: 'Tusshar Kapoor and Radhika Apte steal quiet romantic moments amid bustling Mumbai gullies and warm twilight rooftops.',
+    music_director_clue: 'Tender folk-acoustic duet composed by Sachin-Jigar uniting Shreya Ghoshal’s velvet voice with Tochi Raina’s earthy Sufi tone.',
+    distractors: ['Sawar Loon', 'Iktara', 'Pani Da Rang'],
+    youtube_search_query: 'Saibo Shor in the City Shreya Ghoshal Tochi Raina official',
+    fun_fact: 'Put composer duo Sachin-Jigar firmly on the Bollywood map and remains a favorite unplugged classic.'
+  },
+  {
+    song_name: 'Sawar Loon',
+    movie_name: 'Lootera',
+    artist: 'Monali Thakur, Amit Trivedi',
+    era: '2010s',
+    release_year: 2013,
+    english_riddle_1: 'As the evening breeze stirs the courtyard leaves, my shy heart blushes and wonders—should I adorn myself just a little more for you?',
+    hinglish_lyrics_1: 'Hawa ke jhonke aaj mausamon se rooth gaye, gulon ki shokhiyaan jo bhanwre aake loot gaye, sawar loon, sawar loon',
+    hinglish_lyrics_2: 'Badal rahi hai aaj zindagi ki chaal zara, isi bahaane kyun na main bhi dil ka haal zara',
+    actor_visual_clue: 'Sonakshi Sinha dresses up joyfully in 1950s Bengali silk sarees as Ranveer Singh watches warmly across a vintage zamindar mansion.',
+    music_director_clue: 'Retro S.D. Burman-inspired gem composed by Amit Trivedi with Amitabh Bhattacharya lyrics and Monali Thakur’s Filmfare-winning vocals.',
+    distractors: ['Monta Re', 'Saibo', 'Manwa Laage'],
+    youtube_search_query: 'Sawar Loon Lootera Monali Thakur Amit Trivedi official',
+    fun_fact: 'Monali Thakur won the Filmfare Award for Best Female Playback Singer for this timeless 1950s-styled melody.'
+  },
+  {
+    song_name: 'Ghagra',
+    movie_name: 'Yeh Jawaani Hai Deewani',
+    artist: 'Rekha Bhardwaj, Vishal Dadlani, Pritam',
+    era: '2010s',
+    release_year: 2013,
+    english_riddle_1: 'Swirling my vibrant embroidered skirt across Agra’s streets, I came seeking playful mischief and left the whole tavern spinning.',
+    hinglish_lyrics_1: 'Main ghagra, main ghagra, main ghagra, main aag lagaane aayi hoon, tu dil sambhaal ke rakhna',
+    hinglish_lyrics_2: 'Meri adaaon ka jaadoo chhaa gaya, shehar saara tere peeche aa gaya',
+    actor_visual_clue: 'Madhuri Dixit makes a showstopping cameo dancing with Ranbir Kapoor inside a lantern-lit Rajasthani courtyard.',
+    music_director_clue: 'Spirited folk-dance banger composed by Pritam featuring Rekha Bhardwaj’s rustic charm and Vishal Dadlani’s energetic hook.',
+    distractors: ['Balam Pichkari', 'Badtameez Dil', 'Dilliwaali Girlfriend'],
+    youtube_search_query: 'Ghagra Yeh Jawaani Hai Deewani Madhuri Dixit Ranbir Kapoor',
+    fun_fact: 'Marked an iconic dance collaboration between Ranbir Kapoor and his childhood idol Madhuri Dixit.'
+  },
+  {
+    song_name: 'Manwa Laage',
+    movie_name: 'Happy New Year',
+    artist: 'Arijit Singh, Shreya Ghoshal, Vishal-Shekhar',
+    era: '2010s',
+    release_year: 2014,
+    english_riddle_1: 'This restless heart has finally found its anchor—spinning like a bright kite in the sky, it drifts gently straight toward your smile.',
+    hinglish_lyrics_1: 'Manwa laage, o manwa laage, laage re saanware, laage re saanware, le tera hua jiya ka jiya ka jiya ka yeh gaanv re',
+    hinglish_lyrics_2: 'Tu jo mila toh zindagi khil gayi, har khushi aaj dil ko mil gayi',
+    actor_visual_clue: 'Shah Rukh Khan and Deepika Padukone share glowing twilight dance rehearsals beside shimmering Dubai fountains.',
+    music_director_clue: 'Dreamy romantic duet by Vishal-Shekhar uniting Arijit Singh and Shreya Ghoshal with Irshad Kamil’s lyrical grace.',
+    distractors: ['Gerua', 'Janam Janam', 'Titli'],
+    youtube_search_query: 'Manwa Laage Happy New Year Arijit Singh Shreya Ghoshal official',
+    fun_fact: 'Became one of the fastest Bollywood music videos of 2014 to cross tens of millions of views.'
+  },
+  {
+    song_name: 'Jeena Jeena',
+    movie_name: 'Badlapur',
+    artist: 'Atif Aslam, Sachin-Jigar',
+    era: '2010s',
+    release_year: 2015,
+    english_riddle_1: 'Ever since you walked into my quiet world, I have finally learned what it truly means to live—my soul belongs only to you.',
+    hinglish_lyrics_1: 'Dehleez pe mere dil ki jo rakhe hain tune kadam, tere naam pe meri zindagi likh di mere humdam, haan seekha maine jeena jeena kaise jeena',
+    hinglish_lyrics_2: 'Sachi si hain yeh taareefein, dil se jo maine kari hain, jo tu mila toh saji hain duniya meri humdam',
+    actor_visual_clue: 'Varun Dhawan and Yami Gautam share tender, sunlit memories of married bliss before tragedy turns the story dark.',
+    music_director_clue: 'Acoustic-driven love ballad composed by Sachin-Jigar with Dinesh Vijan & Priya Saraiya lyrics and Atif Aslam’s soaring voice.',
+    distractors: ['Tera Hone Laga Hoon', 'Pehli Nazar Mein', 'Tu Jaane Na'],
+    youtube_search_query: 'Jeena Jeena Badlapur Atif Aslam Sachin Jigar official',
+    fun_fact: 'Topped Indian charts across 2015 and became one of Atif Aslam’s highest-streamed Bollywood ballads.'
+  },
+  {
+    song_name: 'Muskurane',
+    movie_name: 'CityLights',
+    artist: 'Arijit Singh, Jeet Gannguli',
+    era: '2010s',
+    release_year: 2014,
+    english_riddle_1: 'You are the sole reason behind every smile on my face and every soft hum on my lips—my heart refuses to beat for anyone else.',
+    hinglish_lyrics_1: 'Muskurane ki wajah tum ho, gungunaane ki wajah tum ho, jiya jaaye na jaaye na jaaye na o re piya re',
+    hinglish_lyrics_2: 'Dhoop aaye toh chhaanv tum laana, khwaahishon ki baarishon mein bheeg sang jaana',
+    actor_visual_clue: 'Rajkummar Rao and Patralekhaa share warm, hopeful moments of love while navigating life in a big city.',
+    music_director_clue: 'Melodic piano-and-acoustic ballad composed by Jeet Gannguli with Rashmi Singh’s heartfelt lyrics and Arijit Singh’s soaring chorus.',
+    distractors: ['Humdard', 'Khamoshiyan', 'Sanam Re'],
+    youtube_search_query: 'Muskurane CityLights Arijit Singh Jeet Gannguli official',
+    fun_fact: 'Became an evergreen romantic karaoke favorite and earned Rashmi Singh the Filmfare Award for Best Lyricist.'
+  },
+  {
+    song_name: 'Janam Janam',
+    movie_name: 'Dilwale',
+    artist: 'Arijit Singh, Antara Mitra, Pritam',
+    era: '2010s',
+    release_year: 2015,
+    english_riddle_1: 'Walk beside me across lifetime after lifetime; whether it is morning sunshine or pouring rain, let our story never end.',
+    hinglish_lyrics_1: 'Janam janam janam saath chalna yunhi, kasam tumhe kasam aake milna yahin, ek jaan hai bhale do badan ho judaa',
+    hinglish_lyrics_2: 'Meri subah ho tumhi aur tumhi shaam ho, tum dard ho tum hi aaraam ho',
+    actor_visual_clue: 'Shah Rukh Khan and Kajol share an umbrella in pouring rain paying homage to classic Raj Kapoor-Nargis cinema.',
+    music_director_clue: 'Classic romantic symphony composed by Pritam with accordion textures, Amitabh Bhattacharya lyrics, and Arijit Singh & Antara Mitra vocals.',
+    distractors: ['Gerua', 'Manwa Laage', 'Zaalima'],
+    youtube_search_query: 'Janam Janam Dilwale Arijit Singh Antara Mitra Pritam official',
+    fun_fact: 'Its vintage rain-umbrella visual sequence became one of the most iconic SRK-Kajol frames of the 2010s.'
+  },
+  {
+    song_name: 'Enna Sona',
+    movie_name: 'OK Jaanu',
+    artist: 'Arijit Singh, A.R. Rahman',
+    era: '2010s',
+    release_year: 2017,
+    english_riddle_1: 'Why did God craft someone so impossibly beautiful? I could spend every waking moment simply gazing into your eyes.',
+    hinglish_lyrics_1: 'Enna sona kyun rabb ne banaaya, aavan jaavan te main yaara nu manaava',
+    hinglish_lyrics_2: 'Kol hove te sek lagda ae, door jaave te dil jalda ae, kehdi aag naal rabb ne banaaya',
+    actor_visual_clue: 'Aditya Roy Kapur and Shraddha Kapoor dance barefoot through a rainy Mumbai apartment and sunset beach strolls.',
+    music_director_clue: 'Lush modern romantic composition by A.R. Rahman with Gulzar’s Punjabi-infused poetry and Arijit Singh’s tender vocals.',
+    distractors: ['Humma Humma', 'Ae Dil Hai Mushkil', 'Bolna'],
+    youtube_search_query: 'Enna Sona OK Jaanu Arijit Singh AR Rahman official',
+    fun_fact: 'A.R. Rahman adapted his beloved Tamil tune "Enna Solla" with Gulzar’s Punjabi-Hindi chorus for OK Jaanu.'
+  },
+  {
+    song_name: 'Zaalima',
+    movie_name: 'Raees',
+    artist: 'Arijit Singh, Harshdeep Kaur, JAM8',
+    era: '2010s',
+    release_year: 2017,
+    english_riddle_1: 'You who steal hearts so effortlessly, stop hiding your feelings behind shy glances—admit that your gaze searches only for mine.',
+    hinglish_lyrics_1: 'Jo teri khaatir tadpe pehle se hi, kya usey tadpaana o zaalima, o zaalima',
+    hinglish_lyrics_2: 'Saanson mein teri nazdeeqiyon ka itra tu ghol de, main hi kyun ishq zaahir karoon tu bhi kabhi bol de',
+    actor_visual_clue: 'Shah Rukh Khan and Mahira Khan romance across sunlit desert dunes, Moroccan arches, and royal courtyards.',
+    music_director_clue: 'Sweeping romantic ballad composed by JAM8 with Amitabh Bhattacharya’s lyrics and Arijit Singh & Harshdeep Kaur vocals.',
+    distractors: ['Janam Janam', 'Gerua', 'Hawayein'],
+    youtube_search_query: 'Zaalima Raees Arijit Singh Harshdeep Kaur official',
+    fun_fact: 'Became one of 2017’s most iconic romantic songs, pairing Arijit Singh with Sufi powerhouse Harshdeep Kaur.'
+  },
+  {
+    song_name: 'Bolna',
+    movie_name: 'Kapoor & Sons',
+    artist: 'Arijit Singh, Asees Kaur, Tanishk Bagchi',
+    era: '2010s',
+    release_year: 2016,
+    english_riddle_1: 'Do not keep your love locked in silence any longer—speak those unspoken words softly tonight, my beloved.',
+    hinglish_lyrics_1: 'Chhuteya na chhoote mose rang tera dholna, ik tere baajo dooja mera koi mol na, bolna maahi bolna',
+    hinglish_lyrics_2: 'Tere liye aaya main toh tere sang jaana, dholna ve tere naal jindri bitaana',
+    actor_visual_clue: 'Sidharth Malhotra, Fawad Khan, and Alia Bhatt share bittersweet sunlit Coonoor hillside glances.',
+    music_director_clue: 'Delicate acoustic-folk romance composed by Tanishk Bagchi with Dr. Devender Kafir lyrics and Arijit Singh & Asees Kaur vocals.',
+    distractors: ['Kar Gayi Chull', 'Buddhu Sa Mann', 'Enna Sona'],
+    youtube_search_query: 'Bolna Kapoor and Sons Arijit Singh Asees Kaur official',
+    fun_fact: 'Launched Asees Kaur into mainstream Bollywood stardom alongside Tanishk Bagchi’s breakout original melody.'
+  },
+  {
+    song_name: 'Roke Na Ruke Naina',
+    movie_name: 'Badrinath Ki Dulhania',
+    artist: 'Arijit Singh, Amaal Mallik',
+    era: '2010s',
+    release_year: 2017,
+    english_riddle_1: 'No matter how tightly I try to hold back my eyes, teardrops keep spilling over whenever memories of you drift past.',
+    hinglish_lyrics_1: 'Tu jo nazron ke saamne kal hoga nahi, tujhko dekhe bin main mar na jaaoon kahin, roke na ruke naina',
+    hinglish_lyrics_2: 'Kaat-ta hoon laakhon lamhe, kat-te nahi hain, saaye teri yaadon ke hat-te nahi hain',
+    actor_visual_clue: 'Varun Dhawan and Alia Bhatt walk separately down quiet streets in Singapore and Kota aching over unspoken heartbreak.',
+    music_director_clue: 'Soul-stirring acoustic heartbreak ballad composed by Amaal Mallik with Kumaar lyrics and Arijit Singh’s soaring falsetto.',
+    distractors: ['Humsafar', 'Samjhawan', 'Channa Mereya'],
+    youtube_search_query: 'Roke Na Ruke Naina Badrinath Ki Dulhania Arijit Singh official',
+    fun_fact: 'Won widespread acclaim as one of Amaal Mallik and Arijit Singh’s finest heartbreak collaborations.'
+  },
+  {
+    song_name: 'Soch Na Sake',
+    movie_name: 'Airlift',
+    artist: 'Arijit Singh, Tulsi Kumar, Amaal Mallik',
+    era: '2010s',
+    release_year: 2016,
+    english_riddle_1: 'I will love you more deeply than anyone could ever imagine—even if the whole world turns against us, I will never leave your hand.',
+    hinglish_lyrics_1: 'Tenu itna main pyaar karaan, ik pal vich sau baar karaan, tu jaave je mainu chhadd ke, maut da intezaar karaan',
+    hinglish_lyrics_2: 'Koi bhi aisa lamha nahi hai, jisme mere tu hota nahi hai, main so bhi jaaoon raaton mein lekin tu hai ki mujhmein sota nahi hai',
+    actor_visual_clue: 'Akshay Kumar and Nimrat Kaur share quiet moments of warmth and devotion amid elegant candlelit evenings.',
+    music_director_clue: 'Adapted from Hardy Sandhu’s classic "Soch" by Amaal Mallik with Kumaar lyrics and emotive vocals by Arijit Singh and Tulsi Kumar.',
+    distractors: ['Tere Sang Yaara', 'Sanam Re', 'Humdard'],
+    youtube_search_query: 'Soch Na Sake Airlift Arijit Singh Tulsi Kumar official',
+    fun_fact: 'Reimagined the Punjabi chartbuster "Soch" into one of 2016’s biggest Bollywood love ballads.'
+  },
+  {
+    song_name: 'Sanam Re',
+    movie_name: 'Sanam Re',
+    artist: 'Arijit Singh, Mithoon',
+    era: '2010s',
+    release_year: 2016,
+    english_riddle_1: 'Like soothing monsoon showers falling across parched hills, my beloved, become my eternal shelter and stay forever close.',
+    hinglish_lyrics_1: 'Bheegi bheegi sadkon pe main tera intezaar karoon, dheere dheere dil ki zameen ko tere hi naam karoon, sanam re sanam re tu mera sanam hua re',
+    hinglish_lyrics_2: 'Baadalon ki tarah hi toh tune mujhpe saaya kiya hai, baarishon ki tarah hi toh tune khushiyon se bhigaya hai',
+    actor_visual_clue: 'Pulkit Samrat and Yami Gautam embrace amid snow-draped Himalayan valleys, pine forests, and misty mountain roads.',
+    music_director_clue: 'Signature Mithoon monsoon-mountain melody sung with aching intensity by Arijit Singh.',
+    distractors: ['Tum Hi Ho', 'Humdard', 'Muskurane'],
+    youtube_search_query: 'Sanam Re Title Song Arijit Singh Mithoon official',
+    fun_fact: 'Became one of YouTube India’s earliest Bollywood ballads to cross half a billion views.'
+  },
+  {
+    song_name: 'Ban Ja Rani',
+    movie_name: 'Tumhari Sulu',
+    artist: 'Guru Randhawa',
+    era: '2010s',
+    release_year: 2017,
+    english_riddle_1: 'Come be the queen of my heart and I will build you a palace of laughter—every glance from you turns ordinary days into celebration.',
+    hinglish_lyrics_1: 'Ban ja tu meri rani tenu mahal dawa dunga, ban meri mehbooba main tenu taj pawa dunga',
+    hinglish_lyrics_2: 'Sun meri rani rani ban meri rani rani, shahjahan main tera tenu mumtaz bana dunga',
+    actor_visual_clue: 'Vidya Balan and Manav Kaul dance playfully inside their cozy Mumbai apartment celebrating everyday middle-class romance.',
+    music_director_clue: 'Catchy Punjabi-pop earworm written, composed, and sung by Guru Randhawa with slick groove production.',
+    distractors: ['High Rated Gabru', 'Suit Suit', 'Lahore'],
+    youtube_search_query: 'Ban Ja Rani Tumhari Sulu Guru Randhawa official',
+    fun_fact: 'Turned Guru Randhawa’s indie Punjabi hit into a nationwide Bollywood chartbuster in 2017.'
+  },
+  {
+    song_name: 'Dilbaro',
+    movie_name: 'Raazi',
+    artist: 'Harshdeep Kaur, Vibha Saraf, Shankar-Ehsaan-Loy',
+    era: '2010s',
+    release_year: 2018,
+    english_riddle_1: 'Holding your little finger, father, you taught me how to walk—now as I cross the threshold into a new home, do not forget your daughter.',
+    hinglish_lyrics_1: 'Ungli pakad ke tune chalna sikhaya tha na, dehleez oonchi hai yeh paar kara de, baba main teri mallika, tukda hoon tere dil ka',
+    hinglish_lyrics_2: 'Fasal jo kaati thi maine woh aangan mein reh gayi, chidiya jo ud gayi hai woh yaadon mein reh gayi',
+    actor_visual_clue: 'Alia Bhatt bids a tearful bridal farewell to her father Rajit Kapur amid soft traditional Kashmiri wedding rituals.',
+    music_director_clue: 'Heart-melting bidaai folk anthem composed by Shankar-Ehsaan-Loy with Gulzar’s immortal Kashmiri-Hindi lyrics and Harshdeep Kaur’s vocals.',
+    distractors: ['Ae Watan', 'Kabira', 'Kudmayi'],
+    youtube_search_query: 'Dilbaro Raazi Harshdeep Kaur Shankar Ehsaan Loy official',
+    fun_fact: 'Became the signature modern Indian wedding bidaai song and won Gulzar & Harshdeep Kaur top honors.'
+  },
+  {
+    song_name: 'Ae Watan',
+    movie_name: 'Raazi',
+    artist: 'Arijit Singh, Shankar-Ehsaan-Loy',
+    era: '2010s',
+    release_year: 2018,
+    english_riddle_1: 'O my beloved homeland, stay forever flourishing and proud—wherever my footsteps travel in this world, my devotion stays only with you.',
+    hinglish_lyrics_1: 'Ae watan, watan mere, aabaad rahe tu, main jahaan rahoon jahaan mein yaad rahe tu',
+    hinglish_lyrics_2: 'Tu hi meri manzil hai, pehchaan tujhi se, pahoonchoon main jahaan bhi meri buniyaad rahe tu',
+    actor_visual_clue: 'Alia Bhatt stands resolutely in quiet courage honoring her secret mission across borders with tears of pride.',
+    music_director_clue: 'Stirring patriotic anthem composed by Shankar-Ehsaan-Loy with Gulzar’s lyrics and soaring renditions by Arijit Singh and Sunidhi Chauhan.',
+    distractors: ['Teri Mitti', 'Sandese Aate Hain', 'Dilbaro'],
+    youtube_search_query: 'Ae Watan Raazi Arijit Singh Shankar Ehsaan Loy official',
+    fun_fact: 'Arijit Singh won the Filmfare Award for Best Male Playback Singer for this deeply moving patriotic anthem.'
+  },
+  {
+    song_name: 'Chogada',
+    movie_name: 'Loveyatri',
+    artist: 'Darshan Raval, Asees Kaur, Lijo George-DJ Chetas',
+    era: '2010s',
+    release_year: 2018,
+    english_riddle_1: 'Beneath swirling lanterns and festive dhol drums, grab your dandiya sticks and dance across the Navratri night in pure colorful joy.',
+    hinglish_lyrics_1: 'Chogada tara, chhabeela tara, rangeela tara, rangbheru jue tari vaat re',
+    hinglish_lyrics_2: 'Aave na jaave, dil mera gaave, raat saari naache hum saath re',
+    actor_visual_clue: 'Aayush Sharma and Warina Hussain spin through a vibrant Navratri garba ground lit by thousands of glowing fairy lights.',
+    music_director_clue: 'High-energy Gujarati-Bollywood garba smash composed by Lijo George-DJ Chetas with Darshan Raval and Asees Kaur on vocals.',
+    distractors: ['Dholi Taro Dhol Baaje', 'Nagada Sang Dhol', 'Kamariya'],
+    youtube_search_query: 'Chogada Loveyatri Darshan Raval Asees Kaur official',
+    fun_fact: 'Became the undisputed Navratri garba anthem of the late 2010s across India and the diaspora.'
+  },
+  {
+    song_name: 'Te Amo',
+    movie_name: 'Dum Maaro Dum',
+    artist: 'Ash King, Sunidhi Chauhan, Pritam',
+    era: '2010s',
+    release_year: 2011,
+    english_riddle_1: 'Whispering "I love you" under sunlit coastal skies, every glance makes my heart float effortlessly in Spanish-tinged romance.',
+    hinglish_lyrics_1: 'Kisi ko sapna lage tu, kisi ko behti hawa, kisi ko bas baaton mein kare pal mein yahaan wahaan, te amo me te amo',
+    hinglish_lyrics_2: 'Haathon mein haath leke chalein hum saath mein, pyaar ki baarish ho har mulaqaat mein',
+    actor_visual_clue: 'Rana Daggubati and Bipasha Basu share breezy sunset walks along golden Goa beaches and cozy Portuguese lanes.',
+    music_director_clue: 'Latin-acoustic pop romance composed by Pritam with Jaideep Sahni lyrics and Ash King & Sunidhi Chauhan’s smooth vocals.',
+    distractors: ['Pee Loon', 'Senorita', 'Khwabon Ke Parindey'],
+    youtube_search_query: 'Te Amo Dum Maaro Dum Ash King Sunidhi Chauhan Pritam official',
+    fun_fact: 'Showcased Pritam’s breezy Latin-guitar aesthetic and became Ash King’s breakout Bollywood hit.'
+  },
+  {
+    song_name: 'Saudebaazi',
+    movie_name: 'Aakrosh',
+    artist: 'Javed Ali, Pritam',
+    era: '2010s',
+    release_year: 2010,
+    english_riddle_1: 'What a tender bargain of affection you struck with my heart—just one quiet smile from you makes the entire world seem bright.',
+    hinglish_lyrics_1: 'Ik haseen shaam ko, dil mera kho gaya, pehle apna hua karta tha, ab kisi ka ho gaya, saudebaazi ik haseen',
+    hinglish_lyrics_2: 'Aankhon mein basaa hai tera hi khwaab, dil mera maange bas tera hi saath',
+    actor_visual_clue: 'Akshaye Khanna and Bipasha Basu share stolen rustic village romance moments bathed in warm sunset hues.',
+    music_director_clue: 'Silky melody composed by Pritam with Irshad Kamil lyrics and Javed Ali’s effortless, velvety voice.',
+    distractors: ['Tum Tak', 'Jashn-E-Bahaara', 'Pee Loon'],
+    youtube_search_query: 'Saudebaazi Aakrosh Javed Ali Pritam official',
+    fun_fact: 'Javed Ali’s nuanced classical phrasing turned this underrated 2010 Pritam track into a beloved cult classic.'
+  },
+  {
+    song_name: 'Hale Dil',
+    movie_name: 'Murder 2',
+    artist: 'Harshit Saxena',
+    era: '2010s',
+    release_year: 2011,
+    english_riddle_1: 'Listen to the restless condition of my heart—without you every shadow feels heavy, and every breath calls only for your return.',
+    hinglish_lyrics_1: 'Hai kashmakash kaisi yeh, jaane kyun dil beqaraar hai, haal-e-dil tujhko sunaata, dil agar yeh bol paata',
+    hinglish_lyrics_2: 'Tere bina har raat sooni lagti hai, yaad teri dil mein sadaa jagti hai',
+    actor_visual_clue: 'Emraan Hashmi and Jacqueline Fernandez share brooding moody-lit romance scenes amid rain-slicked Goa streets.',
+    music_director_clue: 'Rock-tinged romantic ballad composed and sung by Harshit Saxena with Sayeed Quadri’s aching lyrics.',
+    distractors: ['Zara Sa', 'Woh Lamhe', 'Phir Mohabbat'],
+    youtube_search_query: 'Hale Dil Murder 2 Harshit Saxena official',
+    fun_fact: 'Harshit Saxena won massive acclaim after rising from TV singing contests to compose and sing this 2011 chartbuster.'
+  },
+  {
+    song_name: 'Apna Time Aayega',
+    movie_name: 'Gully Boy',
+    artist: 'Ranveer Singh, Dub Sharma, DIVINE',
+    era: '2010s',
+    release_year: 2019,
+    english_riddle_1: 'Rise up from the narrow backstreets and shatter every ceiling—no matter who doubts you today, our moment of triumph is coming.',
+    hinglish_lyrics_1: 'Kaun bola mujhse na ho paayega, uth ja apni raakh se tu ud ja ab talaash mein, apna time aayega',
+    hinglish_lyrics_2: 'Aasmaan ko chhoona hai, sapna poora karna hai, haar nahi maanenge hum kabhi',
+    actor_visual_clue: 'Ranveer Singh takes the underground Mumbai rap battle mic surrounded by roaring street crowds chanting in unison.',
+    music_director_clue: 'Groundbreaking desi hip-hop anthem produced by Dub Sharma and DIVINE with Ranveer Singh’s fierce rap delivery.',
+    distractors: ['Sadda Haq', 'Kar Har Maidaan Fateh', 'Zinda'],
+    youtube_search_query: 'Apna Time Aayega Gully Boy Ranveer Singh DIVINE official',
+    fun_fact: 'Brought Indian underground hip-hop into mainstream pop culture and won Filmfare’s Best Music Album for Gully Boy.'
+  },
+  {
+    song_name: 'First Class',
+    movie_name: 'Kalank',
+    artist: 'Arijit Singh, Neeti Mohan, Pritam',
+    era: '2010s',
+    release_year: 2019,
+    english_riddle_1: 'Even when destiny throws wild twists our way, keep your head held high—everything else may be ordinary, yet our vibe is top-notch.',
+    hinglish_lyrics_1: 'Meri galiyon se tera karwaan guzre, baaki sab first class hai, baaki sab first class hai',
+    hinglish_lyrics_2: 'Khushiyon ke rang mein rang jaayein aaj, dil mein bajta hai masti ka saaj',
+    actor_visual_clue: 'Varun Dhawan and Kiara Advani perform grand celebratory street choreography across historic 1940s Lahore marketplaces.',
+    music_director_clue: 'Infectious brass-and-dhol banger composed by Pritam with Amitabh Bhattacharya’s witty chorus and Arijit Singh & Neeti Mohan vocals.',
+    distractors: ['Ghar More Pardesiya', 'Kalank', 'Badtameez Dil'],
+    youtube_search_query: 'First Class Kalank Varun Dhawan Arijit Singh Pritam official',
+    fun_fact: 'Showcased Arijit Singh’s upbeat street-dance versatility on one of 2019’s grandest choreographed sets.'
+  },
+  {
+    song_name: 'Sooraj Ki Baahon Mein',
+    movie_name: 'Zindagi Na Milegi Dobara',
+    artist: 'Dominique Cerejo, Clinton Cerejo, Loy Mendonsa, Shankar-Ehsaan-Loy',
+    era: '2010s',
+    release_year: 2011,
+    english_riddle_1: 'Wrapped in the golden arms of the rising sun, cast every sorrow into the sea breeze and celebrate being gloriously alive today.',
+    hinglish_lyrics_1: 'Sooraj ki baahon mein ab hai yeh zindagi, kirnein hain saanson mein baaton mein roshni',
+    hinglish_lyrics_2: 'Aao milke gaayein khushi ka geet naya, har pal zindagi ka hai pyaara naya',
+    actor_visual_clue: 'Hrithik Roshan, Farhan Akhtar, Abhay Deol, Katrina Kaif, and Kalki Koechlin laugh and dance beneath sunny Spanish skies.',
+    music_director_clue: 'Uplifting feel-good pop-rock gem composed by Shankar-Ehsaan-Loy with sunny guitars and Loy Mendonsa & Dominique Cerejo vocals.',
+    distractors: ['Khwabon Ke Parindey', 'Senorita', 'Dil Dhadakne Do'],
+    youtube_search_query: 'Sooraj Ki Baahon Mein Zindagi Na Milegi Dobara official',
+    fun_fact: 'Closes Zindagi Na Milegi Dobara on an ecstatic note of friendship, freedom, and living in the moment.'
+  },
+  {
+    song_name: 'Dil Dhadakne Do',
+    movie_name: 'Zindagi Na Milegi Dobara',
+    artist: 'Shankar Mahadevan, Suraj Jagan, Joi Barua',
+    era: '2010s',
+    release_year: 2011,
+    english_riddle_1: 'Let your heartbeat race freely along open roads—leave hesitation behind and chase the adventure waiting just beyond the horizon.',
+    hinglish_lyrics_1: 'Koi kahe kehta rahe kitna bhi humko deewana, chhodo bhi yeh sab baatein aao yaaron dil dhadakne do',
+    hinglish_lyrics_2: 'Khula aasmaan hai aur raaste hain naye, dosti ke sang chalte chalein hum saare',
+    actor_visual_clue: 'Three best friends speed down European highways in a convertible laughing freely as their road trip kicks off.',
+    music_director_clue: 'Driving road-trip rock anthem composed by Shankar-Ehsaan-Loy with powerhouse vocals by Shankar Mahadevan, Suraj Jagan, and Joi Barua.',
+    distractors: ['Sooraj Ki Baahon Mein', 'Khwabon Ke Parindey', 'Dil Chahta Hai'],
+    youtube_search_query: 'Dil Dhadakne Do Zindagi Na Milegi Dobara Shankar Mahadevan official',
+    fun_fact: 'Its title later inspired Zoya Akhtar’s next ensemble comedy-drama film four years later.'
+  },
+  {
+    song_name: 'Khairiyat',
+    movie_name: 'Chhichhore',
+    artist: 'Arijit Singh, Pritam',
+    era: '2010s',
+    release_year: 2019,
+    english_riddle_1: 'Pause sometime and ask how I am doing without you—your portrait still lives inside my eyes, even across silent years.',
+    hinglish_lyrics_1: 'Khairiyat poochho, kabhi toh kaifiyat poochho, tumhaare bin deewaane ka kya haal hai',
+    hinglish_lyrics_2: 'Dil mera dekho na meri haisiyat poochho, tere bin ek din jaise sau saal hai',
+    actor_visual_clue: 'Sushant Singh Rajput and Shraddha Kapoor reminisce over bittersweet college memories and lingering love across decades.',
+    music_director_clue: 'Heartfelt romantic ballad composed by Pritam with Amitabh Bhattacharya’s timeless poetry and Arijit Singh’s tender phrasing.',
+    distractors: ['Tera Yaar Hoon Main', 'Channa Mereya', 'Pachtaoge'],
+    youtube_search_query: 'Khairiyat Chhichhore Arijit Singh Pritam official',
+    fun_fact: 'Became one of Arijit Singh’s most-viewed songs of all time, surpassing over a billion streams across platforms.'
+  },
+  {
+    song_name: 'Pachtaoge',
+    movie_name: 'Jaani Ve',
+    artist: 'Arijit Singh, B Praak',
+    era: '2010s',
+    release_year: 2019,
+    english_riddle_1: 'If you turn away and walk out on a love this true, one day you will look back with regret realizing nobody will ever cherish you like I did.',
+    hinglish_lyrics_1: 'Ho mujhe chhod kar jo tum jaaoge, bada pachtaoge, bada pachtaoge',
+    hinglish_lyrics_2: 'Sunniyaan sunniyaan galiyaan de vich rol na dein, boohe kise hor layi khol na dein',
+    actor_visual_clue: 'Vicky Kaushal and Nora Fatehi enact dramatic betrayal and heartbreak across misty European cobblestone streets.',
+    music_director_clue: 'Chart-shattering heartbreak anthem composed by B Praak with Jaani’s raw Punjabi-Hindi lyrics and Arijit Singh’s intense vocals.',
+    distractors: ['Khairiyat', 'Filhall', 'Roke Na Ruke Naina'],
+    youtube_search_query: 'Pachtaoge Arijit Singh Vicky Kaushal Nora Fatehi B Praak',
+    fun_fact: 'Became one of India’s biggest non-film music video phenomena, crossing a billion views on YouTube.'
+  },
+  {
+    song_name: 'Duniyaa',
+    movie_name: 'Luka Chuppi',
+    artist: 'Akhil, Dhvani Bhanushali, Abhijit Vaghani',
+    era: '2010s',
+    release_year: 2019,
+    english_riddle_1: 'Call me close into your arms tonight—when you stand right beside me, you alone become my entire universe.',
+    hinglish_lyrics_1: 'Bulaave tujhe yaar aaj meri galiyaan, basaaun tere sang main alag duniyaa',
+    hinglish_lyrics_2: 'Na aaye kabhi dono mein zara bhi faasle, bas ek tu ho ek main hoon aur koi na',
+    actor_visual_clue: 'Kartik Aaryan and Kriti Sanon share playful, affectionate moments decorating their secret live-in home together.',
+    music_director_clue: 'Modern acoustic-pop adaptation of Akhil’s hit "Khaab" arranged by Abhijit Vaghani with Akhil and Dhvani Bhanushali vocals.',
+    distractors: ['Tera Ban Jaunga', 'Ve Maahi', 'Raataan Lambiyan'],
+    youtube_search_query: 'Duniyaa Luka Chuppi Kartik Aaryan Kriti Sanon Akhil official',
+    fun_fact: 'Reworked Akhil’s mega-hit "Khaab" into one of 2019’s most-played wedding-reel love songs.'
+  },
+  {
+    song_name: 'Humdard',
+    movie_name: 'Ek Villain',
+    artist: 'Arijit Singh, Mithoon',
+    era: '2010s',
+    release_year: 2014,
+    english_riddle_1: 'Every silent ache inside my chest melted the day you held my hand—you alone became my soulmate and healer.',
+    hinglish_lyrics_1: 'Pal do pal ki hi kyun hai zindagi, is pyaar ko hai sadiyaan kaafi nahi, toh khuda se maang loon mohlat main ek nayi, rehna hai bas yahaan',
+    hinglish_lyrics_2: 'Ab door tujhse jaana nahi, jo tu mera humdard hai, suhaana har dard hai',
+    actor_visual_clue: 'Sidharth Malhotra and Shraddha Kapoor share luminous lantern-lit evenings and tender rain-soaked glances.',
+    music_director_clue: 'Poignant guitar-and-piano ballad written and composed by Mithoon, brought to life by Arijit Singh’s soaring emotion.',
+    distractors: ['Galliyan', 'Banjaara', 'Muskurane'],
+    youtube_search_query: 'Humdard Ek Villain Arijit Singh Mithoon official',
+    fun_fact: 'Mithoon both wrote the lyrics and composed the music for this standout emotional track from Ek Villain.'
   }
 ];
+
+const BAD_TRACK_RE = /\b(remix|lofi|lo-fi|unplugged|slowed|reverb|karaoke|instrumental|8d|cover|ringtone|mixtape|mashup|live|reprise|dj)\b/i;
 
 let lastDailySyncDate = null;
 let inFlightSyncPromise = null;
 
-/**
- * Queries Apple Music / iTunes India API for a clean, CORS-enabled studio AAC preview URL
- */
-async function fetchItunesPreviewUrl(songName, artistName = '') {
-  try {
-    const query = `${songName} ${artistName.split(',')[0]}`.trim();
-    const url = `https://itunes.apple.com/search?term=${encodeURIComponent(query)}&country=IN&media=music&entity=song&limit=5`;
-    const res = await fetch(url);
-    if (!res.ok) return null;
-    const data = await res.json();
-    const results = data.results || [];
-    const match =
-      results.find((r) => r.previewUrl && r.trackName.toLowerCase().includes(songName.toLowerCase().slice(0, 5))) ||
-      results.find((r) => r.previewUrl);
-    return match ? match.previewUrl : null;
-  } catch (e) {
-    return null;
-  }
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 /**
- * Discovers fresh latest (2024+) Bollywood songs from iTunes India API when the pre-curated pool is exhausted
+ * Queries Apple Music / iTunes India API for a clean, CORS-enabled studio AAC preview URL
+ * (strictly filtering out remixes, lofi, covers, karaoke, and live versions, with rate-limit backoff)
+ */
+async function fetchItunesPreviewUrl(songName, artistName = '', movieName = '') {
+  const primaryArtist = artistName.split(',')[0].split('&')[0].trim();
+  const queries = [
+    `${songName} ${movieName}`.trim(),
+    `${songName} ${primaryArtist}`.trim(),
+    songName.trim()
+  ].filter((q, idx, arr) => q && arr.indexOf(q) === idx);
+
+  for (const query of queries) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const url = `https://itunes.apple.com/search?term=${encodeURIComponent(query)}&country=IN&media=music&entity=song&limit=10`;
+        const res = await fetch(url);
+        if (res.status === 403 || res.status === 429) {
+          await sleep(1200 * (attempt + 1));
+          continue;
+        }
+        if (!res.ok) break;
+        const data = await res.json();
+        const results = (data.results || []).filter((r) => r.previewUrl);
+        if (results.length === 0) break;
+        const cleanTarget = songName.toLowerCase().trim();
+        const cleanResults = results.filter(
+          (r) => !BAD_TRACK_RE.test(r.trackName || '') && !BAD_TRACK_RE.test(r.collectionName || '')
+        );
+        const pool = cleanResults.length > 0 ? cleanResults : results;
+        const match =
+          pool.find((r) => (r.trackName || '').toLowerCase().includes(cleanTarget.slice(0, Math.min(6, cleanTarget.length)))) ||
+          pool[0];
+        if (match && match.previewUrl) return match.previewUrl;
+        break;
+      } catch (e) {
+        await sleep(600);
+      }
+    }
+    await sleep(350);
+  }
+  return null;
+}
+
+/**
+ * Discovers fresh Bollywood songs (balanced mix of latest 2024-2026 hits & famous 2010s classics)
+ * from iTunes India API when the pre-curated pool is exhausted
  */
 async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
   const allSearchTerms = [
+    // Latest 2024-2026 Bollywood hits
     'Bollywood 2026',
     'Bollywood 2025',
     'Hindi 2025 2026',
@@ -673,17 +1156,21 @@ async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
     'Shreya Ghoshal 2025',
     'Jubin Nautiyal 2025',
     'Diljit Dosanjh 2025',
-    'Badshah 2025',
     'Tanishk Bagchi 2025',
     'Anirudh Ravichander Hindi',
-    'Rochak Kohli 2025',
-    'B Praak 2025',
-    'Sonu Nigam 2025',
-    'A R Rahman Hindi 2025',
-    'Hindi Romance 2025',
-    'Hindi Party 2025',
-    'Bollywood Hits 2024',
-    'Indian Pop 2025'
+    // Famous 2010s Bollywood hits
+    'Bollywood Hits 2010s',
+    'Arijit Singh Bollywood',
+    'Pritam Bollywood Hits',
+    'Amit Trivedi Bollywood',
+    'Vishal-Shekhar Bollywood',
+    'Shankar Ehsaan Loy Bollywood',
+    'Sachin-Jigar Bollywood',
+    'Atif Aslam Bollywood',
+    'Mohit Chauhan Bollywood',
+    'Shreya Ghoshal Bollywood',
+    'Mithoon Bollywood',
+    'A R Rahman Hindi'
   ];
 
   // Rotate search terms daily by day-of-year so fresh queries lead every day
@@ -699,15 +1186,25 @@ async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
     if (discovered.length >= limit) break;
     try {
       const url = `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&country=IN&media=music&entity=song&limit=35`;
-      const res = await fetch(url);
-      if (!res.ok) continue;
+      let res = await fetch(url);
+      if (res.status === 403 || res.status === 429) {
+        await sleep(1200);
+        res = await fetch(url);
+      }
+      if (!res.ok) {
+        await sleep(400);
+        continue;
+      }
       const data = await res.json();
+      await sleep(350);
       for (const item of data.results || []) {
         if (!item.previewUrl || !item.trackName) continue;
         if (item.primaryGenreName !== 'Bollywood' && !item.primaryGenreName?.includes('Indian')) continue;
+        if (BAD_TRACK_RE.test(item.trackName) || BAD_TRACK_RE.test(item.collectionName || '')) continue;
 
         const releaseYear = item.releaseDate ? parseInt(item.releaseDate.slice(0, 4), 10) : 2025;
-        if (releaseYear < 2024) continue; // Strictly latest (2024+) tracks only!
+        // Include famous 2010s hits (2010-2019) and latest 2020s hits (2020+)
+        if (releaseYear < 2010) continue;
 
         const cleanTitle = item.trackName
           .replace(/\(From.*?\)/gi, '')
@@ -720,7 +1217,6 @@ async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
 
         const key = cleanTitle.toLowerCase();
         if (cleanTitle.length < 3 || existingNamesSet.has(key)) continue;
-        // Skip duplicate Reprise/Lofi variants if the base song is already in the database
         const baseKey = key.replace(/\s*-?\s*(reprise|lofi|unplugged|slowed|reverb).*$/i, '').trim();
         if (baseKey.length >= 3 && existingNamesSet.has(baseKey)) continue;
 
@@ -732,6 +1228,7 @@ async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
           .replace(/\s*-\s*Single$/i, '')
           .trim();
 
+        const trackEra = releaseYear >= 2020 ? '2020s' : '2010s';
         existingNamesSet.add(key);
         discovered.push({
           song_name: cleanTitle,
@@ -740,7 +1237,7 @@ async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
           clean_movie: movieName,
           artists: item.artistName || 'Bollywood Artist',
           artist: item.artistName || 'Bollywood Artist',
-          era: '2020s',
+          era: trackEra,
           release_year: releaseYear,
           preview_url: item.previewUrl
         });
@@ -803,11 +1300,17 @@ async function _performDailySync(count = 10) {
   }
 
   if (poolCandidates.length > 0) {
-    const resolvedPreviews = await Promise.all(
-      poolCandidates.map((item) =>
-        item.preview_url ? Promise.resolve(item.preview_url) : fetchItunesPreviewUrl(item.song_name, item.artist)
-      )
-    );
+    // Resolve Apple Music studio previews sequentially with gentle pacing to avoid iTunes 403 rate limits
+    const resolvedPreviews = [];
+    for (const item of poolCandidates) {
+      if (item.preview_url) {
+        resolvedPreviews.push(item.preview_url);
+      } else {
+        const preview = await fetchItunesPreviewUrl(item.song_name, item.artist, item.movie_name);
+        resolvedPreviews.push(preview || '');
+        await sleep(450);
+      }
+    }
 
     for (let i = 0; i < poolCandidates.length; i++) {
       const item = poolCandidates[i];
@@ -886,7 +1389,7 @@ async function _performDailySync(count = 10) {
           song_name: candidate.song_name,
           movie_name: candidate.movie_name,
           artist: candidate.artist,
-          era: '2020s',
+          era: candidate.era || (candidate.release_year >= 2020 ? '2020s' : '2010s'),
           release_year: candidate.release_year || 2025,
           english_riddle_1: tpl.r1,
           english_riddle_2: translateHinglishVerseLiterally(tpl.l2),

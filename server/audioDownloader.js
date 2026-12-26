@@ -42,6 +42,24 @@ function getClipPath(cardId) {
   return path.join(CLIPS_DIR, `${cardId}.mp3`);
 }
 
+function getBundledMaxClipId() {
+  let maxId = 398;
+  try {
+    const dailyPath = path.resolve(__dirname, './curated/daily_synced_songs.json');
+    if (fs.existsSync(dailyPath)) {
+      const daily = JSON.parse(fs.readFileSync(dailyPath, 'utf8'));
+      if (Array.isArray(daily)) {
+        for (const item of daily) {
+          if (item && Number(item.id) > maxId) maxId = Number(item.id);
+        }
+      }
+    }
+  } catch (e) {
+    // Fallback to known baseline
+  }
+  return maxId;
+}
+
 function isClipReady(cardId) {
   const filePath = getClipPath(cardId);
   try {
@@ -55,9 +73,9 @@ function isClipReady(cardId) {
   } catch (e) {
     // Filesystem check issue
   }
-  // Cards 1-398 are bundled in public/audio_clips and dist/audio_clips
+  // All persisted curated, famous-50, and daily-synced clips are bundled in public/audio_clips
   const numId = parseInt(cardId, 10);
-  return numId >= 1 && numId <= 398;
+  return numId >= 1 && numId <= getBundledMaxClipId();
 }
 
 const BAD_KEYWORDS = [
