@@ -1216,7 +1216,8 @@ async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
           .trim();
 
         const key = cleanTitle.toLowerCase();
-        if (cleanTitle.length < 3 || existingNamesSet.has(key)) continue;
+        const fuzzyKey = key.replace(/[^a-z0-9]/g, '').replace(/(.)\1+/g, '$1').replace(/e?y$/, 'e');
+        if (cleanTitle.length < 3 || existingNamesSet.has(key) || existingNamesSet.has(`__fz:${fuzzyKey}`)) continue;
         const baseKey = key.replace(/\s*-?\s*(reprise|lofi|unplugged|slowed|reverb).*$/i, '').trim();
         if (baseKey.length >= 3 && existingNamesSet.has(baseKey)) continue;
 
@@ -1230,6 +1231,7 @@ async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
 
         const trackEra = releaseYear >= 2020 ? '2020s' : '2010s';
         existingNamesSet.add(key);
+        existingNamesSet.add(`__fz:${fuzzyKey}`);
         discovered.push({
           song_name: cleanTitle,
           clean_song: cleanTitle,
@@ -1285,7 +1287,12 @@ async function syncDailyLatestSongs(count = 10) {
 async function _performDailySync(count = 10) {
   const todayStr = new Date().toISOString().slice(0, 10);
   const existingNames = getAllSongNames();
-  const existingSet = new Set(existingNames.map((n) => n.toLowerCase().trim()));
+  const existingSet = new Set();
+  for (const n of existingNames) {
+    const k = n.toLowerCase().trim();
+    existingSet.add(k);
+    existingSet.add(`__fz:${k.replace(/[^a-z0-9]/g, '').replace(/(.)\1+/g, '$1').replace(/e?y$/, 'e')}`);
+  }
 
   const addedSongs = [];
 
