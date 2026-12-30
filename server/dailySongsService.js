@@ -1083,7 +1083,18 @@ const LATEST_BOLLYWOOD_POOL = [
   }
 ];
 
-const BAD_TRACK_RE = /\b(remix|lofi|lo-fi|unplugged|slowed|reverb|karaoke|instrumental|8d|cover|ringtone|mixtape|mashup|live|reprise|dj)\b/i;
+const BAD_TRACK_RE = /\b(remix|lofi|lo-fi|unplugged|slowed|reverb|karaoke|instrumental|8d|cover|ringtone|mixtape|mashup|live|reprise|dj|encore)\b/i;
+
+function toFuzzySongKey(name) {
+  return String(name || '')
+    .toLowerCase()
+    .replace(/\(.*?\)|\[.*?\]/g, ' ')
+    .replace(/\b(title\s*track|encore|reprise|lofi|lo-fi|unplugged|slowed|reverb|acoustic|version|happy|sad|duet|male|female)\b/gi, ' ')
+    .replace(/\s*-\s*(from).*$/i, ' ')
+    .replace(/[^a-z0-9]/g, '')
+    .replace(/(.)\1+/g, '$1')
+    .replace(/e?y$/, 'e');
+}
 
 let lastDailySyncDate = null;
 let inFlightSyncPromise = null;
@@ -1216,9 +1227,9 @@ async function discoverLiveBollywoodTracks(existingNamesSet, limit = 10) {
           .trim();
 
         const key = cleanTitle.toLowerCase();
-        const fuzzyKey = key.replace(/[^a-z0-9]/g, '').replace(/(.)\1+/g, '$1').replace(/e?y$/, 'e');
-        if (cleanTitle.length < 3 || existingNamesSet.has(key) || existingNamesSet.has(`__fz:${fuzzyKey}`)) continue;
-        const baseKey = key.replace(/\s*-?\s*(reprise|lofi|unplugged|slowed|reverb).*$/i, '').trim();
+        const fuzzyKey = toFuzzySongKey(cleanTitle);
+        if (cleanTitle.length < 3 || existingNamesSet.has(key) || (fuzzyKey.length >= 3 && existingNamesSet.has(`__fz:${fuzzyKey}`))) continue;
+        const baseKey = key.replace(/\(.*?\)|\[.*?\]/g, ' ').replace(/\s*-?\s*(reprise|lofi|unplugged|slowed|reverb|title track|encore|happy|sad).*$/i, '').replace(/\s+/g, ' ').trim();
         if (baseKey.length >= 3 && existingNamesSet.has(baseKey)) continue;
 
         const movieMatch =
@@ -1291,7 +1302,8 @@ async function _performDailySync(count = 10) {
   for (const n of existingNames) {
     const k = n.toLowerCase().trim();
     existingSet.add(k);
-    existingSet.add(`__fz:${k.replace(/[^a-z0-9]/g, '').replace(/(.)\1+/g, '$1').replace(/e?y$/, 'e')}`);
+    const fz = toFuzzySongKey(k);
+    if (fz.length >= 3) existingSet.add(`__fz:${fz}`);
   }
 
   const addedSongs = [];
@@ -1301,8 +1313,10 @@ async function _performDailySync(count = 10) {
   for (const item of LATEST_BOLLYWOOD_POOL) {
     if (poolCandidates.length >= count) break;
     const key = item.song_name.toLowerCase().trim();
-    if (existingSet.has(key)) continue;
+    const fz = toFuzzySongKey(key);
+    if (existingSet.has(key) || (fz.length >= 3 && existingSet.has(`__fz:${fz}`))) continue;
     existingSet.add(key);
+    if (fz.length >= 3) existingSet.add(`__fz:${fz}`);
     poolCandidates.push(item);
   }
 
