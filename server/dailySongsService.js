@@ -1083,7 +1083,7 @@ const LATEST_BOLLYWOOD_POOL = [
   }
 ];
 
-const BAD_TRACK_RE = /\b(remix|lofi|lo-fi|unplugged|slowed|reverb|karaoke|instrumental|8d|cover|ringtone|mixtape|mashup|live|reprise|dj|encore)\b/i;
+const BAD_TRACK_RE = /\b(remix|lofi|lo-fi|unplugged|slowed|reverb|karaoke|instrumental|8d|cover|ringtone|mixtape|mashup|live|reprise|dj|encore|non[\s-]?stop|medley|jukebox|compilation)\b/i;
 
 function toFuzzySongKey(name) {
   return String(name || '')
